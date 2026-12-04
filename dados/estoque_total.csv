@@ -1,0 +1,991 @@
+SKU,Codigo_OEM,Nome_da_Peca,Lado_LE_LD,Montadora,Modelo_Ano,Estado_da_Peca,Quantidade,Localizacao_Fisica,Preco_Sugerido_BRL,Observacoes,Status
+ITE-0001,RFYE09CE,Retrovisor,LE,Ford,Ford Ranger 2017-2022,Novo,1,Caixa 01 - Sala 02,"700,00",sem capa,Em estoque
+ITE-0002,A178,Retrovisor,LE,Toyota,Hilux 2005-2011,Novo,1,Caixa 01 - Sala 02,"320,00",cromado,Em estoque
+ITE-0003,100275550,Retrovisor,LD,Fiat,Argo / Cronos 2017-2024,Usado,1,Caixa 01 - Sala 02,"400,00",trincado (capa),Em estoque
+ITE-0004,CC20V7724,Retrovisor,LD,VW,Gol 2013,Novo,1,Caixa 01 - Sala 02,"350,00",sem espelho / com pisca,Em estoque
+ITE-0005,52156268,Retrovisor,LD,Chevrolet,Onix / Prisma 2013-2021,Novo,1,Caixa 01 - Sala 02,"380,00",sem capa,Em estoque
+ITE-0006,100244815,Retrovisor,LD,Fiat,Argo / Cronos 2017-2024,Novo,1,Caixa 01 - Sala 02,"350,00",sem capa / manual,Em estoque
+ITE-0007,T5ALHR,Retrovisor,LD,Honda,Fit (2014 - 2017),Novo,1,Caixa 01 - Sala 02,"320,00",sem capa / eletrico / com pisca,Em estoque
+ITE-0008,68462831AA,Retrovisor,LE,RAM,Ram 2500 / 3500 2019 -2022,Novo,1,Caixa 02 - Sala 02,"2.300,00",Elétrico / com pisca,Em estoque
+ITE-0009,RFYE06CE,Retrovisor,LD,Ford,Ranger 2018 -2023,Novo,1,Caixa 02 - Sala 02,"700,00",Elétrico / com pisca,Em estoque
+ITE-0010,G613 / G614,Retrovisor,LD,Toyota,Hilux 2018 - 2025,Novo,1,Caixa 03 - Sala 02,"450,00",Elétrico / com pisca,Em estoque
+ITE-0011,CP20M52025P,Retrovisor,LD,Fiat,Uno 2004 - 2012,Usado,1,Caixa 03 - Sala 02,"80,00",Manual,Em estoque
+ITE-0012,963039477R,Retrovisor,LD,Renault,Kwid 2017 - 2023,Seminovo,1,Caixa 03 - Sala 02,"350,00",Manual / sem capa,Em estoque
+ITE-0013,CC20U6215,Retrovisor,LD,Toyota,Etios 2013 - 2021,Seminovo,1,Caixa 03 - Sala 02,"300,00",Manual / sem capa,Em estoque
+ITE-0014,GC05107,Retrovisor,LD,VW,Nivus 2021,Usado,1,Caixa 03 - Sala 02,"550,00",Elétrico / sem capa,Em estoque
+ITE-0015,23B857501D,Retrovisor,LE,VW,Delivery,Seminovo,1,Caixa 04 - Sala 02,"1.300,00",Elétrico,Em estoque
+ITE-0016,24E47381,Retrovisor,LE,Fiat,Bravo 198,Seminovo,1,Caixa 04 - Sala 02,"450,00",Elétrico / sem capa,Em estoque
+ITE-0017,E9024029,Retrovisor,LD,VW,Gol / Saveiro / Parati G3 G4,Seminovo,1,Caixa 04 - Sala 02,"140,00",Manual,Em estoque
+ITE-0018,20Y1602,Retrovisor,LD,Fiat,Argo / Cronos 2018-2024,Seminovo,1,Caixa 05 - Sala 02,"380,00",Elétrico / sem capa,Em estoque
+ITE-0019,20V8302,Retrovisor,LE,VW,Gol / Saveiro / Voyage G6 G7 G8,Seminovo,1,Caixa 05 - Sala 02,"500,00",Manual / sem capa / sem espelho,Em estoque
+ITE-0020,e90411461,Retrovisor,LD,Fiat,Argo / Cronos 2017-2024,Seminovo,1,Caixa 05 - Sala 02,"500,00",Elétrico,Em estoque
+ITE-0021,cp20j4505,Retrovisor,LE,VW,Gol / Saveiro / Parati G3 G4,Seminovo,1,Caixa 06 - Sala 02,"140,00",Manual / regulagem problema,Em estoque
+ITE-0022,xxxx,Retrovisor,LE,Toyota,Hilux 2012-2015,Seminovo,1,Caixa 06 - Sala 02,"340,00",Elétrico / com pisca / cromado,Em estoque
+ITE-0023,e9024280,Retrovisor,LE,Toyota,Hilux 2005-2011,Seminovo,1,Caixa 06 - Sala 02,"460,00",Elétrico / sem suporte / fio desemcapado,Em estoque
+ITE-0024,e9026476,Retrovisor,LD,Fiat,Uno Mille / Palio 2011-2014,Usado,1,Caixa 06 - Sala 02,"120,00",Fixo,Em estoque
+ITE-0025,272136080,Retrovisor,LD,Fiat,Strada 2012-2020,Usado,1,Caixa 06 - Sala 02,"140,00",Manual,Em estoque
+ITE-0026,e3011007,Retrovisor,LD,Fiat,Palio / Siena 2004-2011,Usado,1,Caixa 07 - Sala 02,"150,00",Manual,Em estoque
+ITE-0027,E9024363,Retrovisor,LE,Renault,Logan Sandero Duster 2008-2014,Usado,1,Caixa 07 - Sala 02,"220,00",Elétrico / sem espelho,Em estoque
+ITE-0028,cp20m52025p,Retrovisor,LD,Fiat,Uno 2004 - 2012,Usado,1,Caixa 07 - Sala 02,"90,00",Fixo,Em estoque
+ITE-0029,e9026665,Retrovisor,LD,Ford,Ranger 2013-2020,Usado,1,Caixa 07 - Sala 02,"400,00",Fixo / sem capa / sem espelho,Em estoque
+ITE-0030,e9014210,Retrovisor,LD,Honda,Fit 2004-2008,Usado,1,Caixa 07 - Sala 02,"350,00",Elétrico,Em estoque
+ITE-0031,e9026347,Retrovisor,LD,VW,Amarok 2010-2023,Seminovo,1,Caixa 07 - Sala 02,"900,00",Elétrico,Em estoque
+ITE-0032,xxxx,Retrovisor,LD,RAM,RAM xxxx,Usado,1,Caixa 08 - Sala 02,"0,00",Elétrico / sem capa / sem espelho,Em estoque
+ITE-0033,e11048863,Retrovisor,LE,VW,Nivus / T-Cross 2020-2024,Usado,1,Caixa 09 - Sala 02,"420,00",Elétrico / sem capa / sem espelho,Em estoque
+ITE-0034,e9026471,Retrovisor,LE,Fiat,Siena 2012-2015,Usado,1,Caixa 09 - Sala 02,"420,00",Manual,Em estoque
+ITE-0035,cp20j4505,Retrovisor,LE,VW,Saveiro / Gol 1999-2013,Usado,1,Caixa 09 - Sala 02,"150,00",Manual / sem espelho,Em estoque
+ITE-0036,20v7002,Retrovisor,LD,VW,Gol / Voyage G6 G7 G8,Usado,1,Caixa 09 - Sala 02,"140,00",Elétrico / sem capa / sem espelho,Em estoque
+ITE-0037,e9024535,Retrovisor,LD,VW,Gol / Voyage G6 G7 G8,Usado,1,Caixa 09 - Sala 02,"300,00",Elétrico / com pisca / sem espelho,Em estoque
+ITE-0038,e9024535,Retrovisor,LE,VW,Gol / Voyage G6 G7 G8,Usado,1,Caixa 09 - Sala 02,"300,00",Elétrico / com pisca / sem espelho,Em estoque
+ITE-0039,e9026477,Retrovisor,LE,Fiat,Palio / Siena 2012-2015,Usado,1,Caixa 01 - Sala 02,"300,00",Elétrico,Em estoque
+ITE-0040,xxxx,Lanterna,LE,Fiat,Strada 2008,Usado,1,Caixa 10 - Sala 02,"80,00",,Em estoque
+ITE-0041,22618241,Lanterna,LE,Honda,Honda City 2018-2021,Seminovo,1,Caixa 10 - Sala 02,"400,00",Com lampada,Em estoque
+ITE-0042,51718013,Lanterna,LE,Fiat,Toro / Punto,Usado,1,Caixa 10 - Sala 02,"180,00",,Em estoque
+ITE-0043,899250633,Laterna,LD,Chevrolet,Classic 2012-2015,Seminovo,1,Caixa 08 - Sala 02,"230,00",Mala,Em estoque
+ITE-0044,e4045488,Retrovisor,LD,Honda,HR-V 2015-2021,Seminovo,1,Sala 02,"460,00",Elétrico,Em estoque
+ITE-0045,e4045910,Retrovisor,LE,Toyota,Corolla 2019-2022,Seminovo,1,Caixa 11 - Sala 02,"400,00",Elétrico / com pisca / sem capa,Em estoque
+ITE-0046,20735011B,Retrovisor,LE,Ford,Ka 2015-2021,Seminovo,1,Caixa 11 - Sala 02,"420,00",Elétrico,Em estoque
+ITE-0047,cp20u5002,Retrovisor,LD,Fiat,Siena / Palio 2012-2022,Usado,1,Caixa 12 - Sala 02,"240,00",Manual / sem capa / sem espelho,Em estoque
+ITE-0048,e9024571,Retrovisor,LE,Chevrolet,Colbalt 2012-2020,Seminovo,1,Caixa 12 - Sala 02,"130,00",Manual,Em estoque
+ITE-0049,e32582,Retrovisor,LE,VW,Polo 2007-2010,Usado,1,Caixa 12 - Sala 02,"150,00",Elétrico,Em estoque
+ITE-0050,e9024280,Retrovisor,LD,Toyota,Hillux 2005-2011,Usado,1,Caixa 12 - Sala 02,"300,00",Elétrico / cromado,Em estoque
+ITE-0051,xxxx,Retrovisor,LE,Chevrolet,Corsa 2002-2012,Usado,1,Caixa 11 - Sala 02,"300,00",Elétrico,Em estoque
+ITE-0052,e9026137,Retrovisor,LD,Toyota,Corolla 2009-2014,Usado,1,Caixa 13 - Sala 02,"350,00",Elétrico / sem capa,Em estoque
+ITE-0053,e40446259,Retrovisor,LE,Toyota,Corolla Cross 2020-2026,Seminovo,1,Caixa 13 - Sala 02,"800,00",Elétrico / com pisca,Em estoque
+ITE-0054,e90411211,Retrovisor,LD,Renault,Duster 2015-2020,Seminovo,1,Sala 02,"420,00",Elétrico,Em estoque
+ITE-0055,41121103101,Retrovisor,LD,Honda,Civic 2012-2016,Seminovo,1,Sala 02,"340,00",Elétrico / sem capa,Em estoque
+ITE-0056,e40446259,Retrovisor,LE,Toyota,Corolla Cross 2020-2026,Seminovo,1,Sala 02,"800,00",Elétrico / com pisca / sem capa,Em estoque
+ITE-0057,jb02807,Retrovisor,LD,Honda,City 2015-2021,Seminovo,1,Sala 02,"320,00",Elétrico / com pisca,Em estoque
+ITE-0058,rx1194,Retrovisor,LD,VW,Gol / Voyage G6 G7 G8,Seminovo,1,Sala 02,"220,00",Manual,Em estoque
+ITE-0059,e11026674,Retrovisor,LE,Chevrolet,Onix / Prisma 2013-2019,Seminovo,1,Sala 02,"220,00",Manual,Em estoque
+ITE-0060,e9021231,Retrovisor,LE,VW,Golf 2007-2012,Usado,1,Caixa 14 - Sala 02,"400,00",Elétrico / com pisca,Em estoque
+ITE-0061,e9026471,Retrovisor,LE,Fiat,Palio / Siena 2013-2014 / Mobi,Seminovo,1,Sala 02,"250,00",Manual,Em estoque
+ITE-0062,e9026809,Retrovisor,LE,Chevrolet,S10 / Blazer 2012-2022,Seminovo,1,Sala 02,"700,00",Elétrico / com pisca,Em estoque
+ITE-0063,e9026477,Retrovisor,LD,Fiat,Palio / Siena 2008-2016,Usado,1,Caixa 14 - Sala 02,"0,00",Manual / avariado / sem capa / sem espelho,Em estoque
+ITE-0064,t9ar,Retrovisor,LD,Honda,City 2015-2021,Usado,1,Sala 02,"200,00",Elétrico / sem capa,Em estoque
+ITE-0065,e9026477,Retrovisor,LE,Fiat,Palio / Siena 2008-2016,Usado,1,Sala 02,"350,00",Elétrico,Em estoque
+ITE-0066,e90411293,Retrovisor,LD,Fiat,Toro,Usado,1,Sala 02,"400,00",Manual / sem capa,Em estoque
+ITE-0067,e9024544,Retrovisor,LE,Fiat,Uno 2012-2019,Usado,1,Sala 02,"350,00",Manual,Em estoque
+ITE-0068,jb02507 t5a lhl,Retrovisor,LE,Honda,Fit 2015-2019,Usado,1,Sala 02,"400,00",Elétrico / com pisca / sem capa,Em estoque
+ITE-0069,e9026471,Retrovisor,LD,Fiat,Palio / Siena 2013-2014 / Mobi,Seminovo,1,Sala 02,"250,00",Manual,Em estoque
+ITE-0070,e4044623,Retrovisor,LD,Toyota,Corolla 2019-2022,Usado,1,Sala 02,"600,00",Elétrico / sem capa,Em estoque
+ITE-0071,e90411536,Retrovisor,LE,Toyota,Yaris 2015-2025,Seminovo,1,Sala 02,"300,00",Elétrico,Em estoque
+ITE-0072,e90411461,Retrovisor,LD,Fiat,Argo / Cronos 2017-2024,Seminovo,1,Sala 02,"300,00",Manual,Em estoque
+ITE-0073,e9024544,Retrovisor,LD,Fiat,Uno 2012-2019,Usado,1,Sala 02,"350,00",Manual,Em estoque
+ITE-0074,e9024363,Retrovisor,LD,Renault,Logan Sandero Duster 2008-2014,Usado,1,Sala 02,"320,00",Elétrico,Em estoque
+ITE-0075,e11026658,Retrovisor,LE,VW,Jetta 2011-2017,Usado,1,Sala 02,"500,00",Elétrico / sem capa / sem espelho,Em estoque
+ITE-0076,e9026665,Retrovisor,LE,Ford,Ranger 2013-2020,Usado,1,Sala 02,"400,00",Elétrico,Em estoque
+ITE-0077,er1160,Retrovisor,NA,Ford,Cargo,Seminovo,1,Sala 02,"220,00",na,Em estoque
+ITE-0078,rh2100144,Farol,LD,VW,Gol / Parati / Saveiro G4,Usado,1,Sala 05,"300,00",,Em estoque
+ITE-0079,1100094,Farol,LD,Chevrolet,Celta 2001-2006,Usado,1,Sala 05,"150,00",,Em estoque
+ITE-0080,pptf20,Farol,LE,Renault,Kwid 2021-2026,Usado,1,Sala 05,"450,00",sem suporte / duvidas lado,Em estoque
+ITE-0081,082141197lm,Farol,LE,Mitsubishi,Pajero / Triton 2007-2015,Seminovo,1,Sala 05,"550,00",,Em estoque
+ITE-0082,pptf20,Farol,LD,Renault,Kwid 2021-2026,Usado,1,Sala 05,"450,00",,Em estoque
+ITE-0083,20j246,Farol,LE,Renault,Kwid 2021-2026,Usado,1,Sala 05,"450,00",,Em estoque
+ITE-0084,5u7941008b,Farol,LD,VW,Gol / Voyage / Saveiro G7 G8,Seminovo,1,Sala 05,"850,00",,Em estoque
+ITE-0085,20b279b,Farol,LD,Chevrolet,S10 / Blazer 2001-2011,Usado,1,Sala 05,"300,00",,Em estoque
+ITE-0086,1100094,Farol,LE,Chevrolet,Celta 2001-2006,Usado,1,Sala 05,"150,00",braçadeira quebrada,Em estoque
+ITE-0087,lh2100143,Farol,LE,VW,Gol / Parati / Saveiro G4,Usado,1,Sala 05,"300,00",,Em estoque
+ITE-0088,2100233,Farol,LE,Fiat,New Uno 2012-2019 / Fiorino,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0089,160713,Farol,LE,VW,Gol / Voyage / Saveiro G5,Usado,1,Sala 05,"550,00",,Em estoque
+ITE-0090,7s65 130006 ch3aa,Farol,LE,Ford,Fiesta 2007-2010,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0091,47970748,Farol,LE,Fiat,New Uno 2012-2022 / Fiorino,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0092,450807480,Farol,LD,VW,Polo - 2007-2014,Usado,1,Sala 05,"600,00",,Em estoque
+ITE-0093,rh1100172,Farol,LD,Chevrolet,Celta / Prisma 2007-2012,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0094,49480748rh,Farol,LD,Fiat,Argo / Cronos 2017-2024,Usado,1,Sala 05,"500,00",,Em estoque
+ITE-0095,92102r15xx,Farol,LD,Hyundai,HB20 2023-2025,Usado,1,Sala 05,"800,00",,Em estoque
+ITE-0096,1360669,Farol,LD,Toyota,Hillux 2016-2020,Usado,1,Sala 05,"2.200,00",LED,Em estoque
+ITE-0097,33151snj m020m1,Farol,LE,Honda,Civic 2006-2011,Usado,1,Sala 05,"650,00",retirado,Baixado
+ITE-0098,46860748,Farol,LD,Chevrolet,Celta 2012-2017,Usado,1,Sala 05,"500,00",,Em estoque
+ITE-0099,6ea941005d,Farol,LE,VW,Polo / Virtus 2017-2022,Usado,1,Sala 05,"480,00",,Em estoque
+ITE-0100,xxxx,Farol,LE,Hyundai,Creta 2017-2021,Usado,1,Sala 05,"600,00",,Em estoque
+ITE-0101,52095236,Farol,LD,Chevrolet,S10 / Blazer 2012-2015,Usado,1,Sala 05,"2.000,00",LED,Retirado
+ITE-0102,52154162,Farol,LE,Chevrolet,Onix 2017-2021,Usado,1,Sala 05,"320,00",,Em estoque
+ITE-0103,1007r007,Farol,LD,Honda,HRV 2019-2021,Novo,1,Sala 05,"1.500,00",LED,Em estoque
+ITE-0104,160550,Farol,LE,Chevrolet,Astra 2003-2011,Usado,1,Sala 05,"600,00",Manual,Em estoque
+ITE-0105,49480711rh,Farol,LD,Fiat,Argo / Cronos 2017-2023,Usado,1,Sala 05,"450,00",,Em estoque
+ITE-0106,lh47410748,Farol,LE,Chevrolet,Spin 2012-2018,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0107,082351108l,Farol,LE,Chevrolet,Montana / Agile 2009-2015,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0108,2306339,Farol,LE,Chevrolet,Onix 2013-2016,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0109,2306339,Farol,LE,Chevrolet,Onix 2013-2016,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0110,721969,Farol,LD,Toyota,Hilux / SW4 2012-2015,Usado,1,Sala 05,"520,00",,Em estoque
+ITE-0111,1850539,Farol,LD,Toyota,Corolla 2020-2026,Usado,1,Sala 05,"1.300,00",,Em estoque
+ITE-0112,1360669,Farol,LD,Toyota,Hillux 2016-2020,Usado,1,Sala 05,"2.200,00",LED,Em estoque
+ITE-0113,924041s100,Lanterna,LD,Hyundai,HB20 2012-2014,Usado,1,Sala 05,"190,00",mala,Em estoque
+ITE-0114,3464634647,Farol Auxiliar,LE,Fiat,Argo 2018-2022,Usado,1,Sala 05,"100,00",,Em estoque
+ITE-0115,xxxx,Farol,LE,Renault,Kwid 2022-2025,Usado,1,Sala 05,"0,00",quebrado,Em estoque
+ITE-0116,mg23022l,Farol Auxiliar,LE,VW,Golf / Polo / Saveiro / Fox G5,Usado,1,Sala 05,"100,00",,Em estoque
+ITE-0117,1074559,Farol Auxiliar,LE,Toyota,Corolla 2015-2019,Usado,1,Sala 05,"160,00",,Em estoque
+ITE-0118,2018739,Farol de Neblina,LD,Toyota,Hillux / SW4,Usado,1,Sala 05,"210,00",com lampada,Em estoque
+ITE-0119,2018739,Farol de Neblina,LE,Toyota,Hillux / SW4,Usado,1,Sala 05,"130,00",,Em estoque
+ITE-0120,922012sxxx,Farol Auxiliar,LE,Hyundai,IX35 2019,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0121,68266926AA,Farol Diurno,LD,Jeep,Compass 2017-2021,Usado,1,Sala 05,"300,00",,Em estoque
+ITE-0122,1 n0 01104801,Farol de Neblina,LE,VW,Gol / Voyage G6,Usado,1,Sala 05,"250,00",,Em estoque
+ITE-0123,xxxx,Farol Auxiliar,LD,Honda,HRV 2016-2019,Usado,1,Sala 05,"70,00",,Em estoque
+ITE-0124,51741266,Farol de Neblina,NA,Fiat,Siena / Doblo / Strada,Usado,1,Sala 05,"150,00",,Em estoque
+ITE-0125,26226304f301k,Farol de Neblina,NA,Fiat,Toro / Argo / Cronos,Usado,1,Sala 05,"200,00",,Em estoque
+ITE-0126,12643 l1b/6,Farol Auxiliar,LD,Toyota,Hillux / Corolla / Yaris,Seminovo,1,Sala 05,"280,00",,Em estoque
+ITE-0127,imm0322178,Farol Auxiliar,LD,Fiat,Punto,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0128,33550tm6,Lanterna ,LD,Honda,City 2009-2012,Usado,1,Sala 05,"200,00",,Em estoque
+ITE-0129,300667,Lanterna,LE,RAM,2500 / 3500 2019-2024,Seminovo,1,Sala 05,"3.000,00",,Em estoque
+ITE-0130,6815610d66000,Lanterna,LE,Toyota,Etios 2014 - 2017,Usado,1,Sala 05,"600,00",,Em estoque
+ITE-0131,530027,Farol Diurno,LE,Jeep,Commander 2021-2025,Seminovo,1,Sala 05,"900,00",,Em estoque
+ITE-0132,e4044623,Retrovisor,LD,Toyota,Hillux / SW4 2016-2020,Seminovo,1,Sala 02,"500,00",,Em estoque
+ITE-0133,xxxx,Lanterna,LD,Toyota,Corolla 2020-2024,Usado,1,Caixa 15 - Sala 05,"800,00",,Em estoque
+ITE-0134,081121931rf,Lanterna,LD,Toyota,Corolla 2010-2014,Usado,1,Caixa 15 - Sala 05,"450,00",,Em estoque
+ITE-0135,xxxx,Lanterna,LE,VW,Voyage G6 G7,Usado,1,Caixa 15 - Sala 05,"450,00",,Em estoque
+ITE-0136,2038989,Farol Auxiliar,LD,Mitsubishi,L200 Triton 2021-2025,Seminovo,1,Sala 05,"240,00",,Em estoque
+ITE-0137,xxxx,Lanterna,LD,Fiat,Uno 2004 - 2012,Usado,1,Sala 05,"110,00",,Em estoque
+ITE-0138,92201bx000,Farol de Neblina,LE,Hyundai,Creta 2021-2024,Seminovo,1,Sala 05,"400,00",,Em estoque
+ITE-0139,559015,Lanterna,LE,Honda,Fit 2009-2014,Usado,1,Sala 05,"200,00",,Em estoque
+ITE-0140,460433,Lanterna,LE,Chevrolet,Onix 2012 - 2019,Seminovo,1,Sala 05,"300,00",,Em estoque
+ITE-0141,600702,Lanterna,LD,Hyundai,Tucson 2005 - 2016,Seminovo,1,Sala 05,"300,00",,Em estoque
+ITE-0142,647901,Lanterna,LD,Mitsubishi,Titron 2008-2015,Seminovo,1,Sala 05,"150,00",,Em estoque
+ITE-0143,1527719,Lanterna,LE,Nissan,Frontier 2017 - 2021,Seminovo,1,Sala 05,"500,00",,Em estoque
+ITE-0144,460399,Lanterna,LE,VW,Amarok 2012-2024,Usado,1,Sala 05,"200,00",,Em estoque
+ITE-0145,460541,Lanterna,LE,Ford,Ka 2015-2018,Usado,1,Sala 05,"250,00",,Em estoque
+ITE-0146,814560k040,Lanterna,LE,Toyota,Hilux / SW4 2016-2020,Seminovo,1,Sala 05,"420,00",refletora,Em estoque
+ITE-0147,14141063,Lanterna ,LE,Fiat,Siena 2008 - 2012,Usado,1,Sala 05,"0,00",extremamente sujo,Em estoque
+ITE-0148,814560k040,Lanterna,LD,Toyota,Hilux / SW4 2016-2020,Seminovo,1,Sala 05,"420,00",refletora,Em estoque
+ITE-0149,647901,Lanterna,LD,Mitsubishi,Titron 2008-2015,Seminovo,1,Sala 05,"150,00",,Em estoque
+ITE-0150,648358,Lanterna,LE,Ford,Ranger 2010-2012,Usado,1,Sala 05,"350,00",,Em estoque
+ITE-0151,xxxx,Lanterna ,LD,VW,Voyage G5,Usado,1,Sala 05,"200,00",,Em estoque
+ITE-0152,688897,Lanterna,LD,Fiat,Palio 2012 - 2017,Usado,1,Sala 05,"400,00",,Em estoque
+ITE-0153,0821219w6rf,Lanterna,LD,Toyota,Hillux 2006-2015,Usado,1,Sala 05,"200,00",,Em estoque
+ITE-0154,95469055,Lanterna,LE,Chevrolet,Cruze 2011 - 2016,Usado,1,Sala 05,"220,00",,Em estoque
+ITE-0155,xxxx,Farol Auxiliar,LE,Hyundai,HB20 2023-2025,Usado,1,Sala 05,"150,00",amassado,Em estoque
+ITE-0156,3658999,Lanterna,LD,VW,Saveiro G7 G8,Seminovo,1,Sala 05,"300,00",,Em estoque
+ITE-0157,93354702,Lanterna,LE,Chevrolet,S10 2009-2011,Usado,1,Sala 05,"200,00",,Em estoque
+ITE-0158,imm1811007,Lanterna,LD,Toyota,Hilux 2012-2015,Usado,1,Sala 05,"300,00",Baixa,retirado
+ITE-0159,34150tr8m0l,Lanterna,LD,Honda,Civic 2012 - 2016,Usado,1,Sala 05,"300,00",Muito sujo,Em estoque
+ITE-0160,xxxx,Lanterna ,NA,Volvo,FH,Usado,1,Sala 05,"0,00",,Em estoque
+ITE-0161,109276,Lanterna,LE,Honda,City 2018 - 2020,Usado,1,Sala 05,"700,00",,Em estoque
+ITE-0162,xxxx,Lanterna,LE,Chevrolet,Spin 2012-2018,Usado,1,Sala 05,"300,00",,Em estoque
+ITE-0163,xxxx,Lanterna,LE,Fiat,Strada 2005 - 2007,Usado,1,Sala 05,"120,00",,Em estoque
+ITE-0164,460374,Lanterna,LD,VW,Gol G4,Usado,1,Sala 05,"220,00",,Em estoque
+ITE-0165,2511869,Lanterna,LE,Jeep,Compass 2022 - 2025,Usado,1,Sala 05,"1.100,00",,Em estoque
+ITE-0166,511595,Lanterna,LD,Fiat,Strada 2009 - 2013,Usado,1,Sala 05,"250,00",com lampada,Em estoque
+ITE-0167,5506P,Lanterna,LD,Honda,Fit 2015-2019,Usado,1,Sala 05,"500,00",com lampada,Em estoque
+ITE-0168,460448,Lanterna,LD,Chevrolet,S10 2012 - 2020,Usado,1,Sala 05,"300,00",,Em estoque
+ITE-0169,1394699,Lanterna,LD,VW,Gol G6,Usado,1,Sala 05,"600,00",com lampada,Em estoque
+ITE-0170,xxxx,Lanterna,LD,Fiat,Strada 2005 - 2007,Usado,1,Sala 05,"120,00",,Em estoque
+ITE-0171,OO254,Lanterna,LE,Mitsubishi,ASX 2010-2015,Usado,1,Sala 05,"400,00",com lampada,Em estoque
+ITE-0172,6ea945095c,Lanterna,LE,VW,Polo 2023 - 2025,Usado,1,Sala 05 ,"650,00",com lampada,Em estoque
+ITE-0173,081121931rf,Lanterna,LD,Toyota,Corolla 2012-2014,Usado,1,Sala 05,"450,00",com led,Em estoque
+ITE-0174,92404r15,Lanterna,LE,Hyundai,HB20 2021 - 2024,Seminovo,1,Sala 05,"300,00",refletora,Em estoque
+ITE-0175,j5600mpecet2lh,Lanterna,LE,Jeep,Compass 2021 - 2024,Seminovo,0,Sala 05,"400,00",tampa,retirado
+ITE-0176,924031s,Lanterna,LE,Hyundai,HB20 2016-2019,Seminovo,1,Sala 05,"450,00",,Em estoque
+ITE-0177,5200209,Lanterna,LE,Fiat,Uno Mille  ,Seminovo,1,Sala 05,"300,00",com circuito,Em estoque
+ITE-0178,815610k310,Lanterna,LE,Toyota,Hilux 2017 - 2025,Seminovo,1,Sala 05,"200,00",,Em estoque
+ITE-0179,2287179,Lanterna,LD,VW,Saveiro G7 G8,Seminovo,1,Sala 05,"200,00",,Em estoque
+ITE-0180,xxxx,Lanterna,LD,VW,Saveiro / Parati G1,Usado,1,Sala 05,"100,00",Fume,Em estoque
+ITE-0181,92401r1200,Lanterna,LE,Hyundai,HB20 Sedan 2019 - 2022,Seminovo,1,Caixa 16 - Sala 05,"850,00",,Em estoque
+ITE-0182,92402r1200,Lanterna,LE,Hyundai,HB20 Sedan 2019 - 2022,Seminovo,1,Caixa 16 - Sala 05,"850,00",,Em estoque
+ITE-0183,92404r1200,Lanterna,LD,Hyundai,HB20 Sedan 2019 - 2022,Seminovo,1,Caixa 16 - Sala 05,"350,00",tampa,Em estoque
+ITE-0184,92403r1200,Lanterna,LE,Hyundai,HB20 Sedan 2019 - 2022,Seminovo,1,Caixa 16 - Sala 05,"350,00",tampa,Em estoque
+ITE-0185,460465,Lanterna,LE,Hyundai,HB20 Sedan 2014 - 2018,Seminovo,1,Sala 05,"350,00",,Em estoque
+ITE-0186,1570019,Lanterna,LE,Honda,HR-V 2016-2018,Seminovo,1,Sala 05,"1.100,00",,Em estoque
+ITE-0187,8155102630,Lanterna,LD,Toyota,Corolla 2012-2014,Usado,1,Sala 05,"450,00",,Em estoque
+ITE-0188,2306379,Lanterna,LE,VW,Polo 2018 - 2022,Seminovo,1,Sala 05,"650,00",,Em estoque
+ITE-0189,460403,Lanterna,LE,VW,Saveiro G5 - G6,Usado,1,Sala 05,"200,00",,Em estoque
+ITE-0190,5c6945095e,Lanterna,LE,VW,Jetta 2011-2014,Usado,1,Sala 05,"480,00",,Em estoque
+ITE-0191,460373,Lanterna,LE,VW,Gol G4,Usado,1,Sala 05,"180,00",Fume,Em estoque
+ITE-0192,2079249,Lanterna,LD,VW,Polo 2018 - 2022,Seminovo,1,Sala 05,"450,00",,Em estoque
+ITE-0193,2077389,Lanterna,LD,VW,Gol G7 / G8,Seminovo,1,Sala 05,"130,00",,Em estoque
+ITE-0194,1200119,Lanterna,LD,Honda,Fit 2015-2019,Usado,1,Sala 05,"500,00",com lampada,Em estoque
+ITE-0195,8158102640,Lanterna,LD,Toyota,Corolla 2014 - 2017,Usado,1,Sala 05,"400,00",mala,Em estoque
+ITE-0196,8159102640,Lanterna,LE,Toyota,Corolla 2014 - 2017,Usado,1,Sala 05,"400,00",mala,Em estoque
+ITE-0197,26211723,Farol Auxiliar,LD,Chevrolet,Tracker 2021 - 2024,Seminovo,1,Sala 05,"420,00",,Em estoque
+ITE-0198,410200,Lanterna ,LD,Ford,Ka 2015 - 2018,Seminovo,1,Sala 05,"550,00",com lampada,Em estoque
+ITE-0199,460431,Lanterna,LE,Chevrolet,Onix 2012 - 2019,Usado,1,Sala 05,"160,00",,Em estoque
+ITE-0200,460431,Lanterna,LE,Chevrolet,Onix 2012 - 2019,Usado,1,Sala 05,"230,00",,Em estoque
+ITE-0201,n1wz13404bv,Lanterna,LD,Ford,Ranger 2023 - 2025,Seminovo,1,Sala 05,"900,00",,Em estoque
+ITE-0202,xxxx,Lanterna,LD,KIA,Sportage 2009 - 2011,Seminovo,1,Sala 05,"650,00",,Em estoque
+ITE-0203,50150883,Farol,LE,Jeep,Compass 2022 - 2025,Seminovo,1,Sala 05,"1.100,00",,Em estoque
+ITE-0204,xxxx,Lanterna,LE,Honda,Civic 2017 - 2020,Usado,1,Sala 05,"800,00",,Em estoque
+ITE-0205,0843111c8l,Farol,LE,Ford,Ka 2015 - 2018,Seminovo,1,Sala 05,"300,00",,Em estoque
+ITE-0206,100259422,Farol,LE,Fiat,Strada 2020 - 2025,Seminovo,1,Sala 05,"1.200,00",LED,Em estoque
+ITE-0207,7s6513005 ch3aa,Farol,LD,Ford,Fiesta 2007-2010,Seminovo,1,Sala 05,"320,00",,Em estoque
+ITE-0208,xxxx,Farol,LD,Ford,New Fiesta 2013 - 2018,Usado,1,Sala 05,"420,00",,Em estoque
+ITE-0209,92101r1000,Farol,LE,Hyundai,HB20 2020 - 2024,Seminovo,1,Sala 05,"580,00",,Em estoque
+ITE-0210,1775559,Farol,LE,Hyundai,Creta 2017 - 2025,Seminovo,1,Sala 05,"2.200,00",LED,Em estoque
+ITE-0211,33150t5ap01,Farol,LE,Honda,Fit 2015 - 2019,Seminovo,1,Sala 05,"500,00",,Em estoque
+ITE-0212,2004379,Retrovisor,LD,Honda,Fit 2015 - 2021,Seminovo,1,Sala 02,"450,00",elétrico / com pisca / sem capa,Em estoque
+ITE-0213,1111270,Pisca Retrovisor,LD,Toyota,Hilux 2012-2015,Seminovo,1,Sala 05,"130,00",,Em estoque
+ITE-0214,261650223r,Pisca Retrovisor,LE,Renault,Master,Seminovo,1,Sala 05,"100,00",,Em estoque
+ITE-0215,1092369,Farol Auxiliar,LE,Mitsubishi,Lancer 2011 - 2019,Seminovo,1,Sala 05,"300,00",,Em estoque
+ITE-0216,52144831,Cinto,LE,Chevrolet,Onix / Prisma 2013-2019,Novo,1,Sala 05,"680,00",dianteiro,Em estoque
+ITE-0217,21296050,Retrovisor,LD,Jeep,Renegade 2015 - 2020,Novo,1,Sala 02,"500,00",Elétrico / com pisca,Em estoque
+ITE-0218,32109saag20306,Chicote,NA,Honda,Fit 2004-2008,Usado,1,Sala 05,"300,00",,Em estoque
+ITE-0219,26406576,Magueira Inferior do Radiador,NA,Chevrolet,Onix 2020 - 2025,Novo,1,Sala 05,"100,00",,Em estoque
+ITE-0220,rjxe05ce,Retrovisor,LE,Toyota,Etios 2014 - 2021,Novo,1,Sala 02,"400,00",Elétrico,Em estoque
+ITE-0221,1168499,Retrovisor,LE,Fiat,Argo 2018-2025,Usado,1,Sala 02,"500,00",Elétrico,Em estoque
+ITE-0222,623102516,Grade Dianteira,NA,Renault,Kardian 2024 - 2026,Novo,1,Sala 03,"700,00",,Em estoque
+ITE-0223,z924x401,Chicote,NA,Hyundai,Creta 2021-2024,Usado,2,Sala 03 - Caixa 17,"100,00",lanterna traseira,Em estoque
+ITE-0224,5678055600,Chicote,NA,Chevrolet,S10 2024 - 2025,Novo,1,Sala 03 - Caixa 17,"120,00",lanterna traseira,Em estoque
+ITE-0225,22433ab,Chicote,NA,Chevrolet,Onix 2020 - 2024,Usado,1,Sala 03 - Caixa 17,"110,00",lanterna traseira,Em estoque
+ITE-0226,l528834,Chicote,NA,Ford,Ranger 2023 - 2026,Usado,2,Sala 03 - Caixa 17,"200,00",lanterna traseira,Em estoque
+ITE-0227,z924r510,Chicote,NA,Hyundai,HB20 2020 - 2022,Usado,1,Sala 03 - Caixa 17,"120,00",lanterna traseira,Em estoque
+ITE-0228,22433aa,Chicote,NA,Chevrolet,Onix 2020 - 2024,Usado,1,Sala 03 - Caixa 17,"110,00",lanterna traseira,Em estoque
+ITE-0229,22407aa,Chicote,NA,Chevrolet,Onix Plus 2020 - 2024,Usado,1,Sala 03 - Caixa 17,"100,00",lanterna traseira canto,Em estoque
+ITE-0230,24126az60a,Chicote,LD,Nissan,Livina 2008 - 2015,Usado,1,Sala 03 - Caixa 17,"120,00",porta traseira,Em estoque
+ITE-0231,br49450939,Chicote,NA,Fiat,Argo 2017 - 2024,Usado,1,Sala 03 - Caixa 17,"100,00",lanterna mala ,Em estoque
+ITE-0232,z924r310,Chicote,NA,Hyundai,HB20 2020 - 2024,Usado,1,Sala 03 - Caixa 17,"120,00",lanterna traseira,Em estoque
+ITE-0233,916551s030,Chicote,LE,Hyundai,HB20 2012 - 2019,Usado,1,Sala 03 - Caixa 17,"100,00",porta traseira,Em estoque
+ITE-0234,281155129R,Multimidia,NA,Renault,Sandero / Oroch / Logan / Duster,Usado,1,Sala 03 - Caixa 18,"400,00",gasto,Em estoque
+ITE-0235,281151567r,Multimidia,NA,Renault,Sandero / Logan,Usado,1,Sala 03 - Caixa 18,"900,00",,Em estoque
+ITE-0236,8612002-e90,Multimidia,NA,Toyota,Corolla 2008 - 2013,Usado,1,Sala 03 - Caixa 18,"300,00",,Em estoque
+ITE-0237,2da073a,Ventoinha,NA,VW,Gol / Saveiro / Voyage,Novo,1,Sala 03,"400,00",,Em estoque
+ITE-0238,xxxx,Parachoque,LD,Toyota,Hilux 2016 - 2024,Seminovo,1,Sala 03,"300,00",cromado,Em estoque
+ITE-0239,71151t14m00,Grade Dianteira,NA,Honda,City 2022 - 2023,Seminovo,1,Sala 03 D2 E2,"300,00",inferior,Em estoque
+ITE-0240,620727808r,Moldura Parachoque Dianteiro,NA,Renault,Duster 2018 - 2024,Seminovo,1,Sala 03 D2 E2,"320,00",,Em estoque
+ITE-0241,5u0853651p,Grade Dianteira,NA,VW,Gol Saveiro Voyage G7,Seminovo,1,Sala 03 D2 E2,"300,00",retirado,Baixado
+ITE-0242,863521s010,Grade Dianteira,NA,Hyundai,HB20 2012 - 2015,Novo,1,Sala 03 D2 E2,"200,00",superior,Em estoque
+ITE-0243,xxxx,Moldura Grade Dianteira,NA,Toyota,Hilux 2020,Novo,1,Sala 03 D2 E2,"120,00",,Em estoque
+ITE-0244,531120d200,Grade Dianteira,NA,Toyota,Etios 2012 - 2015,Seminovo,1,Sala 03 D2 E2,"100,00",inferior,Em estoque
+ITE-0245,xxxx,Grade Dianteira,NA,Chevrolet,Celta / Prisma 2012 - 2015,Seminovo,1,Sala 03 D2 E2,"110,00",,Em estoque
+ITE-0246,xxxx,Grade Dianteira,NA,Honda,City 2015 - 2017,Seminovo,1,Sala 03 D2 E2,"320,00",,Em estoque
+ITE-0247,94716356,Grade Dianteira,NA,Chevrolet,Corsa 2008 - 2014,Usado,1,Sala 03 D2 E2,"60,00",,Em estoque
+ITE-0248,52119785,Grade Dianteira,NA,Chevrolet,Onix / Prisma 2013-2016,Seminovo,1,Sala 03 D2 E2,"400,00",inferior,Em estoque
+ITE-0249,979238,Moldura Parachoque Dianteiro,NA,Renault,Duster / Oroch 2016 - 2020,Seminovo,1,Sala 03 D2 E2,"450,00",inferior,Em estoque
+ITE-0250,100221804,Protetor Parachoque dianteiro,NA,Fiat,Toro 2017,Usado,1,Sala 03 D2 E2,"300,00",,Em estoque
+ITE-0251,xxxx,Protetor intercooler,NA,Honda,Fit 2015 - 2017,Usado,1,Sala 03 D2 E2,"0,00",Torto,Em estoque
+ITE-0252,26212166,Grade Dianteira,NA,Chevrolet,Onix 2020 - 2025,Novo,2,Sala 03 D2 E2,"500,00",,Em estoque
+ITE-0253,26272437,Moldura Porta malas,NA,Chevrolet,Onix 2020 - 2024,Seminovo,1,Sala 03 D2 E2,"110,00",,Em estoque
+ITE-0254,865611s010,Grade Dianteira,NA,Hyundai,HB20 2012 - 2015,Seminovo,1,Sala 03 D2 E2,"110,00",inferior,Em estoque
+ITE-0255,100201975sx,Ponteira,LE,Fiat,Strada 2013 - 2020,Seminovo,1,Sala 03 D2 E2,"200,00",,Em estoque
+ITE-0256,26340213,Moldura Interna Mala,NA,Chevrolet,Onix 2020 - 2025,Novo,1,Sala 03 D2 E2,"220,00",,Em estoque
+ITE-0257,52095980,Bumper Dianteiro,NA,Chevrolet,S10 2017 - 2020,Novo,1,Sala 03 D2 E2,"500,00",,Em estoque
+ITE-0258,xxxx,Grade Dianteira,NA,VW,Amarok 2017 - 2021,Novo,1,Sala 03 D2 E2,"700,00",,Em estoque
+ITE-0259,622545638r,Grade Dianteira,NA,Renault,Logan Sandero 2013 - 2019,Seminovo,1,Sala 03 D2 E2,"350,00",inferior,Em estoque
+ITE-0260,52047314,Grade Dianteira,NA,Chevrolet,Onix 2013 - 2019,Novo,1,Sala 03 D2 E2,"110,00",,Em estoque
+ITE-0261,71115t5n,Grade Dianteira,NA,Honda,Fit 2018 - 2021,Novo,1,Sala 03 D2 E2,"250,00",inferior,Em estoque
+ITE-0262,1sb853677,Grade Dianteira,NA,VW,Up 2014 - 2017,Novo,1,Sala 03 D2 E2,"300,00",,Em estoque
+ITE-0263,531120d690,Grade Dianteira,NA,Toyota,Yaris 2018 - 2022,Novo,1,Sala 03 D2 E2,"230,00",inferior,Em estoque
+ITE-0264,979226,Grade Dianteira,NA,Renault,Duster / Oroch 2016 - 2020,Novo,1,Sala 03 D2 E2,"220,00",,Em estoque
+ITE-0265,100201932dx,Ponteira,LD,Fiat,Strada 2013 - 2020,Seminovo,2,Sala 03 D2 E2,"200,00",,Em estoque
+ITE-0266,100253293,Ponteira,LD,Fiat,Strada 2020 - 2025,Novo,1,Sala 03 D2 E2,"350,00",,Em estoque
+ITE-0267,817511s200,Moldura Tampa Traseira,NA,Hyundai,HB20 2012 - 2018,Novo,1,Sala 03 D2 E2,"200,00",,Em estoque
+ITE-0268,100170834,Ponteira,LD,Fiat,Strada 2012,Seminovo,1,Sala 03 D2 E2,"180,00",,Em estoque
+ITE-0269,xxxx,Estribo,NA,Toyota,Hilux 2005 - 2012,Usado,1,Sala 03 D2 E2,"0,00",,Em estoque
+ITE-0270,514100k021,Protetor de Carter,NA,Toyota,Hilux 2005 - 2015,Seminovo,1,Sala 03 D2 E2,"800,00",,Em estoque
+ITE-0271,84672896,Grade Dianteira,NA,Chevrolet,S10 2021 - 2024,Novo,1,Sala 03 D2 E2,"280,00",,Em estoque
+ITE-0272,100197464,Moldura Placa,NA,Fiat,Siena 2012 - 2019,Novo,1,Sala 03 D2 E2,"140,00",,Em estoque
+ITE-0273,5u0853677k,Grade Dianteira,NA,VW,Gol G7,Novo,2,Sala 03 D2 E2,"270,00",,Em estoque
+ITE-0274,85074152r,Ponteira,LD,Renault,Kwid 2017 - 2019,Novo,1,Sala 03 D2 E2,"200,00",branco,Em estoque
+ITE-0275,85074152r,Ponteira,LD,Renault,Kwid 2017 - 2019,Seminovo,1,Sala 03 D2 E2,"200,00",preto,Em estoque
+ITE-0276,26364110,Moldura Farol de Neblina,LE,Chevrolet,Onix 2020 - 2023,Seminovo,1,Sala 03 D2 E2,"100,00",,Em estoque
+ITE-0277,1002176870,Spoiler Lateral,LD,Fiat,Toro 2016 - 2020,Seminovo,1,Sala 03 D2 E2,"150,00",,Em estoque
+ITE-0278,xxxx,Friso Borrachão,LE,Chevrolet,S10 2012 - 2020,Novo,1,Sala 03 D2 E2,"140,00",,Em estoque
+ITE-0279,1002183980,Moldura Porta Dianteira,LD,Fiat,Toro 2017 - 2023,Novo,1,Sala 03 D2 E2,"190,00",,Em estoque
+ITE-0280,52074079,Moldura Dianteira,NA,Chevrolet,S10 / Blazer 2017 - 2019,Novo,1,Sala 03 D2 E2,"100,00",,Em estoque
+ITE-0281,71123t5n,Moldura Grade Dianteira,NA,Honda,Fit 2018 - 2021,Novo,1,Sala 03 D2 E2,"180,00",,Em estoque
+ITE-0282,71122t5n,Moldura Grade Dianteira,NA,Honda,Fit 2018 - 2021,Novo,1,Sala 03 D2 E2,"120,00",inferior,Em estoque
+ITE-0283,xxxx,Ponteira,LD,VW,Saveiro G5 - G6,Novo,1,Sala 03 D2 E2,"200,00",,Em estoque
+ITE-0284,521130k160,Moldura Parachoque Dianteiro,LE,Toyota,Hilux 2013 - 2015,Seminovo,1,Sala 03 D2 E2,"120,00",,Em estoque
+ITE-0285,7585012050,Spoiler Lateral,LD,Toyota,Corolla 2009 - 2014,Seminovo,1,Sala 03 D2 E2,"250,00",,Em estoque
+ITE-0286,2g5853856,Spoiler Lateral,LD,VW,Nivus 2020 - 2024,Usado,1,Sala 03 D2 E2,"200,00",uma trava quebrada,Em estoque
+ITE-0287,757410k160,Moldura externa porta traseira,LD,Toyota,Hilux ,Seminovo,1,Sala 03 D2 E2,"300,00",,Em estoque
+ITE-0288,6ea853777b,Moldura Painel Frontal,NA,VW,Virtus 2018 - 2024,Seminovo,1,Sala 03 D2 E2,"100,00",,Em estoque
+ITE-0289,100264200,Grade Radiador,NA,Fiat,Mobi 2020 - 2024,Seminovo,1,Sala 03 D2 E2,"250,00",,Em estoque
+ITE-0290,52614ok110,Defletor Frontal,NA,Toyota,Hilux 2021 - 2024,Novo,1,Sala 03 D2 E2,"500,00",,Em estoque
+ITE-0291,2g5854732ld,Moldura Paralama Dianteiro,LD,VW,Nivus 2020 - 2024,Novo,1,Sala 03 D2 E2,"100,00",,Em estoque
+ITE-0292,53293yp170,Defletor Lateral Radiador,LD,Toyota,SW4,Novo,1,Sala 03 D2 E2,"300,00",,Em estoque
+ITE-0293,901720763,Porta luva,NA,Chevrolet,Spin 2018 - 2019,Novo,1,Sala 03 - Caixa 23 - D1,"80,00",,Em estoque
+ITE-0294,xxxx,Adesivo,LE,Chevrolet,S10 2009-2011,Novo,1,Sala 03 - Caixa 19 - D1,"50,00",,Em estoque
+ITE-0295,863821s200,Adesivo,LE,Hyundai,HB20 2016 - 2019,Novo,1,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0296,863811s000,Adesivo,LE,Hyundai,HB20 2016 - 2019,Novo,1,Sala 03 - Caixa 19 - D1,"60,00",,Em estoque
+ITE-0297,863631s000,Adesivo ,LE,Hyundai,HB20 2016 - 2019,Novo,2,Sala 03 - Caixa 19 - D1,"60,00",,Em estoque
+ITE-0298,863621s000,Adesivo,LE,Hyundai,HB20 2016 - 2019,Novo,2,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0299,863821s000,Adesivo ,LE,Hyundai,HB20 2016 - 2019,Novo,1,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0300,759210k010,Adesivo ,LD,Toyota,Hilux 2005 - 2011,Novo,1,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0301,990449627r,Adesivo Porta,LD,Renault,Kwid,Novo ,1,Sala 03 - Caixa 19 - D1,"250,00",,Em estoque
+ITE-0302,51870085,Adesivo,NA,Fiat,Uno Way,Novo,1,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0303,100177905001,Adesivo,,,,,,Sala 03 - Caixa 19 - D1,"0,00",,Em estoque
+ITE-0304,10026391001,Adesivo  Porta,LE,Fiat,Strada Endurance,Novo,1,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0305,759220k010,Adesivo Coluna,LE,Toyota ,Hilux 2005 - 2011,Novo,1,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0306,759240k010,Adesivo Coluna,LE,Toyota ,Hilux 2005 - 2016,Novo,1,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0307,100257327001,Adesivo,,,,,,Sala 03 - Caixa 19 - D1,"0,00",,Em estoque
+ITE-0308,100257333001,Adesivo,,,,,,Sala 03 - Caixa 19 - D1,"0,00",,Em estoque
+ITE-0309,xxxx,Adesivo,NA,Chevrolet,,Novo,1,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0310,5u7853422mx1,Adesivo  Paralama,NA,VW,Saveiro Robust,Novo,1,Sala 03 - Caixa 19 - D1,"50,00",,Em estoque
+ITE-0311,57u853415my2,Adesivo Paralama,NA,VW,Saveiro Robust,Novo,1,Sala 03 - Caixa 19 - D1,"50,00",,Em estoque
+ITE-0312,xxxx,Adesivo Decalque,NA,Ford,Ranger,Novo,1,Sala 03 - Caixa 19 - D1,"100,00",,Em estoque
+ITE-0313,ads1115,Adesivo,NA,Chevrolet,S10 FlexPower,Novo,2,Sala 03 - Caixa 19 - D1,"60,00",,Em estoque
+ITE-0314,1002562740,Cinto Dianteiro,LE,Fiat,Strada 2020 - 2025,Usado,1,Sala 03 - Caixa 20 - C1 D1,"350,00",,Em estoque
+ITE-0315,620997500e,Cinto ,LD,VW,Gol / Voyage G7 G8,Usado,1,Sala 03 - Caixa 20 - C1 D1,"350,00",,Em estoque
+ITE-0316,624867700c,Cinto Dianteiro,LE,VW,Fox 2009 - 2015,Usado,1,Sala 03 - Caixa 20 - C1 D1,"300,00",,Em estoque
+ITE-0317,94772783,Cinto Dianteiro,LE,Chevrolet,S10 2012 - 2018,Usado,1,Sala 03 - Caixa 20 - C1 D1,"450,00",quebrado,Retirado
+ITE-0318,624867800c,Cinto Dianteiro,LD,VW,Fox 2009 - 2015,Usado,1,Sala 03 - Caixa 20 - C1 D1,"300,00",,Em estoque
+ITE-0319,620997400e,Cinto ,LE,VW,Gol / Voyage G7 G8,Usado,1,Sala 03 - Caixa 20 - C1 D1,"350,00",,Em estoque
+ITE-0320,1002562730,Cinto Dianteiro,LD,Fiat,Strada 2020 - 2025,Usado,1,Sala 03 - Caixa 20 - C1 D1,"350,00",,Em estoque
+ITE-0321,1002284830,Cinto Dianteiro,LE,Fiat,Mobi 2017 - 2020,Usado,1,Sala 03 - Caixa 20 - C1 D1,"350,00",,Em estoque
+ITE-0322,34133468,Cinto Traseiro,LD,Chevrolet,Astra 1999 - 2011,Usado,1,Sala 03 - Caixa 20 - C1 D1,"300,00",,Em estoque
+ITE-0323,46544436,Protetor Bocal,NA,Fiat,Strada / Fiorino,Novo,1,Sala 03 - Caixa 21 - C1 D1,"120,00",,Em estoque
+ITE-0324,26276731,Moldura Interna Porta,LE,Chevrolet,Montana 2023 - 2024,Novo,1,Sala 03 - Caixa 21 - C1 D1,"50,00",,Em estoque
+ITE-0325,94772339,Pisante Traseiro,LE,Chevrolet,S10 2012 - 2025,Novo,1,Sala 03 - Caixa 21 - C1 D1,"120,00",,Em estoque
+ITE-0326,261521020r,Par Moldura Farol Neblina,LD / LE,Renault ,Kwid 2018 - 2019,Novo,1,Sala 03 - Caixa 21 - C1 D1,"210,00",,Em estoque
+ITE-0327,5u0853665s9b9,Moldura Friso Neblina,LE,VW,Gol / Saveiro / Voyage G7,Novo,2,Sala 03 - Caixa 21 - C1 D1,"40,00",,Em estoque
+ITE-0328,735258678,Moldura Caçamba,LD,Fiat,Strada 2004 - 2011,Novo,4,Sala 03 - Caixa 21 - C1 D1,"60,00",,Em estoque
+ITE-0329,100201807,Moldura Ponta Caçamba,LD,Fiat,Strada 2014 - 2020,Novo,3,Sala 03 - Caixa 21 - C1 D1,"80,00",,Em estoque
+ITE-0330,100253252,Moldura Farol de Neblina,LE,Fiat,Strada 2021 - 2023,Seminovo,1,Sala 03 - Caixa 21 - C1 D1,"70,00",,Em estoque
+ITE-0331,735258679,Moldura Caçamba,LE,Fiat,Strada 2004 - 2011,Novo,4,Sala 03 - Caixa 21 - C1 D1,"60,00",,Em estoque
+ITE-0332,521120k011,Moldura Alargador Parachoque dianteiro,LD,Toyota,Hilux 2005 - 2011,Seminovo,1,Sala 03 - Caixa 22 - D1,"200,00",,Em estoque
+ITE-0333,557510k190,Moldura Churasqueira,LE,Toyota,Hilux 2005 - 2015,Seminovo,1,Sala 03 - Caixa 22 - D1,"150,00",,Em estoque
+ITE-0334,5257602150,Suporte Traseiro Parachoque Traseiro,LE,Toyota,Corolla 2015 - 2019,Seminovo,1,Sala 03 - Caixa 22 - D1,"230,00",,Em estoque
+ITE-0335,525350d270,Guia Parachoque Dianteiro,LD,Toyota,Yaris 2019,Novo,1,Sala 03 - Caixa 22 - D1,"80,00",,Em estoque
+ITE-0336,52126883,Moldura Farol de Milha,LE,Chevrolet,S10 2017 - 2021,Novo,1,Sala 03 - Caixa 22 - D1,"70,00",,Em estoque
+ITE-0337,5u0853665p,Moldura Farol Milha,LE,VW,Gol G7,Novo,1,Sala 03 - Caixa 22 - D1,"90,00",,Em estoque
+ITE-0338,94772338,Pisante Traseiro,LE,Chevrolet,S10 2012 - 2025,Novo,1,Sala 03 - Caixa 22 - D1,"120,00",,Em estoque
+ITE-0339,878101s100,Moldura Coluna Traseira,LE,Hyundai,HB20S 2012 - 2019,Usado,1,Sala 03 - Caixa 22 - D1,"60,00",,Em estoque
+ITE-0340,5u0853665q,Moldura Milha,LE,VW,Gol / Voyage / Saveiro G7 G8,Novo,1,Sala 03 - Caixa 22 - D1,"40,00",,Em estoque
+ITE-0341,j7bb15a298ab,Moldura Milha,LD,Ford,Ka 2019 - 2022,Usado,1,Sala 03 - Caixa 22 - D1,"110,00",,Em estoque
+ITE-0342,525910d380,Parabarro Traseiro,LD,Toyota,Etios 2012 - 2016,Novo,1,Sala 03 - Caixa 22 - D1,"120,00",,Em estoque
+ITE-0343,52141946,Moldura Parachoque Dianteiro,LD,Chevrolet,S10 2017 - 2020,Novo,1,Sala 03 - Caixa 22 - D1,"90,00",,Em estoque
+ITE-0344,84512051,Moldura Milha,LD,Chevrolet,S10 2021 - 2024,Novo,1,Sala 03 - Caixa 23 - D1,"200,00",,Em estoque
+ITE-0345,51964313,Moldura Milha,LD,Jeep,Renegade 2015 - 2021,Seminovo,1,Sala 03 - Caixa 23 - D1,"130,00",,Em estoque
+ITE-0346,51964967,Moldura Milha,LE,Jeep,Renegade 2015 - 2021,Seminovo,1,Sala 03 - Caixa 23 - D1,"130,00",,Em estoque
+ITE-0347,31828,Difusor de Ar,NA,Ford,F-250 / F-350 / F-4000,Usado,1,Sala 03 - Caixa 23 - D1,"100,00",,Em estoque
+ITE-0348,er1211c,Braço Retrovisor Inferior,LE,Volvo,FH 2010 - 2014,Usado,1,Sala 03 - Caixa 23 - D1,"140,00",,Em estoque
+ITE-0349,ab3913a356aa,Pisca Retrovisor,LE,Ford,Ranger 2012 - 2023,Usado,1,Sala 03 - Caixa 23 - D1,"120,00",,Em estoque
+ITE-0350,l0388308aa,Moldura Trilho Banco,LD,Jeep,Compass 2016 - 2025,Usado,1,Sala 03 - Caixa 23 - D1,"40,00",,Em estoque
+ITE-0351,dx100201936,Tampa Milha,LD,Fiat,Strada 2014 - 2019,Novo,2,Sala 03 - Caixa 23 - D1,"140,00",,Em estoque
+ITE-0352,46417713,Moldura Fechadura Mala,NA,Fiat,Uno / Palio 2004 - 2013,Novo,1,Sala 03 - Caixa 23 - D1,"30,00",,Em estoque
+ITE-0353,u5132,Bomba de Injeção,NA,Chevrolet,Onix / Prisma,Usado,1,Sala 03 - Caixa 23 - D1,"200,00",,Em estoque
+ITE-0354,22752508,Sensor de Ar,NA,Chevrolet,S10 / Blazer,Usado,1,Sala 03 - Caixa 23 - D1,"100,00",Baixado,Retirado
+ITE-0355,521098360,Mangueira Radiador Inferior,NA,Fiat,Argo 2018 - 2023,Usado,1,Sala 03 - Caixa 23 - D1,"150,00",,Em estoque
+ITE-0356,1k6955651,Bomba Limpador Parabrisa,NA,VW,,Usado,1,Sala 03 - Caixa 23 - D1,"60,00",,Em estoque
+ITE-0357,8191002330,Refletor Traseiro,LD,Toyota,Corolla 2021 - 2025,Usado,1,Sala 03 - Caixa 23 - D1,"90,00",,Em estoque
+ITE-0358,100201809,Moldura Acabamento Superior,LE,Fiat,Strada 2014 - 2020,Usado,1,Sala 03 - Caixa 24 - D1,"80,00",,Em estoque
+ITE-0359,71105t5n,Defletor Radiador,LD,Honda,Fit 2015 - 2017,Usado,1,Sala 03 - Caixa 24 - D1,"120,00",,Em estoque
+ITE-0360,mbfc115ca,Moldura Milha,LD,Mitsubishi,Triton 2017 - 2020,Novo,1,Sala 03 - Caixa 24 - D1,"100,00",,Em estoque
+ITE-0361,mbfc115ca,Moldura Milha,LE,Mitsubishi,Triton 2017 - 2020,Novo,1,Sala 03 - Caixa 24 - D1,"100,00",,Em estoque
+ITE-0362,100254267,Emblema Dianteiro,NA,Fiat,Strada 2022 - 2024,Novo,2,Sala 03 - Caixa 24 - D1,"100,00",,Em estoque
+ITE-0363,9097502064,Emblema Traseiro,NA,Toyota,Etios 2018,Novo,1,Sala 03 - Caixa 24 - D1,"90,00",,Em estoque
+ITE-0364,9097502064,Emblema Traseiro,NA,Toyota,Etios 2018,Usado,1,Sala 03 - Caixa 24 - D1,"50,00",,Em estoque
+ITE-0365,863411s000,Emblema Traseiro,NA,Hyundai,HB20 2012 - 2019,Novo,1,Sala 03 - Caixa 24 - D1,"50,00",,Em estoque
+ITE-0366,xxxx,Emblema,NA,VW,Delivery,Novo,1,Sala 03 - Caixa 24 - D1,"200,00",,Em estoque
+ITE-0367,7543102100,Emblema Traseiro,NA,Toyota,Corolla 2009 - 2019,Novo,2,Sala 03 - Caixa 24 - D1,"90,00",,Em estoque
+ITE-0368,52017091,Emblema Dianteiro,NA,Chevrolet,Montana / Agile 2012 - 2016,Novo,1,Sala 03 - Caixa 24 - D1,"80,00",,Em estoque
+ITE-0369,xxxx,Emblema,NA,Ford,x,Novo,1,Sala 03 - Caixa 24 - D1,"120,00",,Em estoque
+ITE-0370,754420d120,Emblema Traseiro,NA,Toyota,Etios 2012 - 2020,Novo,1,Sala 03 - Caixa 24 - D1,"80,00",,Em estoque
+ITE-0371,75441tasa0,Emblema Traseiro,NA,Toyota,SW4,Usado,1,Sala 03 - Caixa 24 - D1,"90,00",,Em estoque
+ITE-0372,84729374,Emblema Dianteiro,NA,Chevrolet,S10 / Blazer 2012 - 2022,Novo,1,Sala 03 - Caixa 24 - D1,"110,00",,Em estoque
+ITE-0373,7544102310,Emblema Traseiro,NA,Toyota,Corolla 2014 - 2019,Novo,1,Sala 03 - Caixa 24 - D1,"70,00",,Em estoque
+ITE-0374,7544402860,Emblema Traseiro,NA,Toyota,Corolla 2009 - 2019,Novo,1,Sala 03 - Caixa 24 - D1,"60,00",,Em estoque
+ITE-0375,xxxx,Emblema,NA,Jeep,Renegade,Usado,1,Sala 03 - Caixa 24 - D1,"50,00",,Em estoque
+ITE-0376,753110k050,Emblema Dianteiro,NA,Toyota,Hilux 2005 - 2015,Novo,1,Sala 03 - Caixa 24 - D1,"150,00",,Em estoque
+ITE-0377,51932710,Emblema Dianteiro,NA,Fiat,Uno / Fiorino / Punto / Toro,Novo,3,Sala 03 - Caixa 24 - D1,"80,00",,Em estoque
+ITE-0378,7899622602548,Emblema Traseiro,NA,VW,Saveiro G5 G6,Novo,1,Sala 03 - Caixa 24 - D1,"60,00",,Em estoque
+ITE-0379,f85z1542528d,Emblema Traseiro,NA,Ford,F250,Novo,1,Sala 03 - Caixa 24 - D1,"80,00",,Em estoque
+ITE-0380,52102777,Defletor,LD,Chevrolet,Onix 2017 - 2019,Novo,1,Sala 03 - Caixa 24 - D1,"50,00",,Em estoque
+ITE-0381,52157119,Emblema Traseiro,NA,Chevrolet,Onix / Prisma 2019 - 2021,Novo,1,Sala 03 - Caixa 24 - D1,"90,00",,Em estoque
+ITE-0382,848909804r,Emblema Mala,NA,Renault ,Sandero / Logan,Novo,1,Sala 03 - Caixa 24 - D1,"70,00",,Em estoque
+ITE-0383,75700t5su00,Emblema Dianteiro,NA,Honda,Fit / City 2018 - 2021,Novo,1,Sala 03 - Caixa 24 - D1,"70,00",,Em estoque
+ITE-0384,7899622604023,Emblema Dianteiro,NA,Honda,Civic 2007 - 2011 / Fit 2009 - 2014,Novo,1,Sala 03 - Caixa 24 - D1,"60,00",,Em estoque
+ITE-0385,754270k150,Emblema Porta,LE,Toyota,Hilux 2015 - 2023,Novo,1,Sala 03 - Caixa 24 - D1,"70,00",,Em estoque
+ITE-0386,214982460r,Defletor Radiador,LD,Renault ,Master III,Novo,1,Sala 03 - Caixa 25 - D1,"300,00",,Em estoque
+ITE-0387,ds7z17d943a1x,Suporte Parachoque Traseiro,LE,Ford,Fusion 2017,Novo,1,Sala 03 - Caixa 25 - D1,"150,00",,Em estoque
+ITE-0388,2g5853665a,Moldura Milha,LE,VW,Nivus 2020 - 2024,Novo,1,Sala 03 - Caixa 26 - E1,"200,00",,Em estoque
+ITE-0389,8200372693,Moldura Parabarro,LD,Renault ,Sandero / Logan / Duster,Novo,1,Sala 03 - Caixa 26 - E1,"120,00",,Em estoque
+ITE-0390,5211502530,Suporte Guia Parachoque,LD,Toyota,Corolla 2019 - 2023,Usado,1,Sala 03 - Caixa 26 - E1,"100,00",,Em estoque
+ITE-0391,263360029r,Moldura Farol Milha,LE,Renault ,Master 2023 - 2025,Usado,1,Sala 03 - Caixa 26 - E1,"100,00",,Em estoque
+ITE-0392,8200785585,Defletor Radiador,LD,Renault ,Master 2014 - 2020,Usado,1,Sala 03 - Caixa 26 - E1,"75,00",,Em estoque
+ITE-0393,5u0853665aa,Moldura Milha,LE,VW,Gol G7,Novo,1,Sala 03 - Caixa 26 - E1,"100,00",retirado,Baixado
+ITE-0394,xxxx,Adesivo,NA,Toyota,Hilux 2009 - 2012,Novo,1,Sala 03 - Caixa 19 - D1,"60,00",,Em estoque
+ITE-0395,100253393,Suporte Placa Traseira,NA,Fiat,Strada 2020 - 2024,Usado,1,Sala 03 - D2 - C2,"130,00",,Em estoque
+ITE-0396,52068533,Pisante Traseiro,NA,Chevrolet,Montana 2011 - 2021,Usado,1,Sala 03 - D2 - C2,"150,00",,Em estoque
+ITE-0397,85771r1400,Moldura Porta malas,NA,Hyundai,HB20 2020 - 2025,Novo,1,Sala 03 - D2 - C2,"140,00",,Em estoque
+ITE-0398,e720391000,Friso Lateral Caçamba,LE,Fiat,Strada 2021,Novo,4,Sala 03 - D2 - C2,"120,00",,Em estoque
+ITE-0399,7353802190,Moldura Tampa Traseira,NA,Fiat,Strada 2004 - 2013,Novo,2,Sala 03 - D2 - C2,"60,00",,Em estoque
+ITE-0400,916405,Parachoque Traseiro,NA,VW,TCross 2019 - 2023,Novo,1,Sala 03 - D2 - C2,"500,00",,Em estoque
+ITE-0401,86590r1000,Lip Parachoque,NA,Hyundai,HB20 2019 - 2022,Novo,1,Sala 03 - D2 - C2,"90,00",,Em estoque
+ITE-0402,557810k230,Grade Churrasqueira,NA,Toyota,Hilux 2016 - 2023,Novo,1,Sala 03 - D2 - C2,"300,00",,Em estoque
+ITE-0403,2126889,Moldura Painel Cortina,NA,Scania,Serie 6,Novo ,1,Sala 03 - D2 - C2,"300,00",,Em estoque
+ITE-0404,5u1819404,Grade Churrasqueira,LD,VW,Gol G5,Novo,1,Sala 03 - D2 - C2,"100,00",,Em estoque
+ITE-0405,1002151470,Grade Churrasqueira,NA,Fiat,Toro 2016 - 2024,Novo,1,Sala 03 - D2 - C2,"400,00",,Em estoque
+ITE-0406,6ea819404e,Acabamento Churrasqueira,LD,VW,Polo / Virtus 2018 - 2025,Novo,1,Sala 03 - D2 - C2,"200,00",,Em estoque
+ITE-0407,26248152,Reforço Parachoque Dianteiro,NA,Chevrolet,Onix 2021 - 2024,Novo,1,Sala 03 - D2 - C2,"200,00",,Em estoque
+ITE-0408,21322517,Moldura Capo,NA,DAF,XF,Novo,1,Sala 03 - D2 - C2,"200,00",,Em estoque
+ITE-0409,84077172,Moldura Grade Inferior Traseiro,NA,Chevrolet,Cruze 2017 - 2021,Novo,1,Sala 03 - D2 - C2,"120,00",,Em estoque
+ITE-0410,620267651r,Grade Parachoque Inferior,NA,Renault ,Kwid 2017 - 2022,Novo,1,Sala 03 - D2 - C2,"200,00",,Em estoque
+ITE-0411,52120481,Defletor Suporte Radiador,NA,Chevrolet,S10 1996 - 2011,Novo,1,Sala 03 - D2 - C2,"150,00",,Em estoque
+ITE-0412,100165925,Moldura Paralama Dianteiro,LD,Fiat,Uno 2004 - 2012,Novo,1,Sala 03 - D2 - C2,"80,00",,Em estoque
+ITE-0413,100165926,Moldura Paralama Dianteiro,LE,Fiat,Uno 2004 - 2012,Novo,1,Sala 03 - D2 - C2,"80,00",,Em estoque
+ITE-0414,100253149,Moldura Paralama Traseiro,LE,Fiat,Strada 2021 - 2024,Usado,1,Sala 03 - D2 - C2,"0,00",retirado,baixado
+ITE-0415,100279008,Moldura Paralama Traseiro,LD,Fiat,Strada 2021 - 2024,Novo,1,Sala 03 - D2 - C2,"150,00",,Em estoque
+ITE-0416,5u7853502c,Moldura Paralama Dianteiro,LD,VW,Saveiro G7 G8,Novo,1,Sala 03 - D2 - C2,"140,00",,Em estoque
+ITE-0417,5u7853504c,Moldura Paralama Traseiro,LD,VW,Saveiro G7 G8,Novo,1,Sala 03 - D2 - C2,"140,00",,Em estoque
+ITE-0418,2g5854818,Moldura Paralama Traseiro,LD,VW,Nivus 2020 - 2024,Novo,1,Sala 03 - D2 - C2,"140,00",,Em estoque
+ITE-0419,100165924,Moldura Paralama Traseiro,LE,Fiat,Palio / Uno 2004 - 2012,Novo,1,Sala 03 - D2 - C2,"140,00",,Em estoque
+ITE-0420,100165923,Moldura Paralama Traseiro,LD,Fiat,Palio / Uno 2004 - 2012,Novo,1,Sala 03 - D2 - C2,"140,00",,Em estoque
+ITE-0421,100204844,Moldura Paralama Traseiro,LE,Fiat,Strada 2014 - 2016,Novo,3,Sala 03 - D2 - C2,"110,00",,Em estoque
+ITE-0422,87712m4000,Moldura Paralama Dianteiro,LD,Hyundai,Creta 2016 - 2022,Novo,1,Sala 03 - D2 - C2,"150,00",,Em estoque
+ITE-0423,788a27317r,Moldura Paralama Traseiro,LE,Renault ,Kwid 2016 - 2022,Novo,1,Sala 03 - D2 - C2,"220,00",,Em estoque
+ITE-0424,638132298r,Moldura Paralama Dianteiro,LE,Renault ,Kwid 2016 - 2022,Novo,1,Sala 03 - D2 - C2,"220,00",,Em estoque
+ITE-0425,638120100r,Moldura Paralama Dianteiro,LD,Renault ,Kwid 2016 - 2022,Novo,1,Sala 03 - D2 - C2,"220,00",,Em estoque
+ITE-0426,788a27317r,Moldura Paralama Traseiro,LD,Renault ,Kwid 2016 - 2022,Novo,1,Sala 03 - D2 - C2,"220,00",,Em estoque
+ITE-0427,100261524,Moldura Paralama Traseiro,LD,Fiat,Pulse 2022 - 2024,Usado,1,Sala 03 - D2 - C2,"140,00",,Em estoque
+ITE-0428,100227584,Moldura Paralama Traseiro,LE,Fiat,Mobi 2019 - 2025,Seminovo,1,Sala 03 - D2 - C2,"160,00",,Em estoque
+ITE-0429,5u6853502b,Moldura Paralama Dianteiro,LD,VW,Gol Track G7,Novo,1,Sala 03 - D2 - C2,"200,00",,Em estoque
+ITE-0430,1002151700,Moldura Paralama Dianteiro,LE,Fiat,Toro 2016 - 2021,Novo,1,Sala 03 - D2 - C2,"250,00",,Em estoque
+ITE-0431,87742m4000,Moldura Paralama Traseiro,LD,Hyundai,Creta 2016 - 2022,Novo,1,Sala 03 - D2 - C2,"150,00",,Em estoque
+ITE-0432,74450toaa0,Moldura Paralama Traseiro,LE,Honda,CRV 2012 - 2016,Novo,1,Sala 03 - D2 - C2,"130,00",,Em estoque
+ITE-0433,72761togaa000,Acabamento Externo Porta Traseira,LE,Honda,CRV 2012 - 2016,Novo,1,Sala 03 - D2 - C2,"100,00",,Em estoque
+ITE-0434,72970togaa000,Moldura Porta Traseiro Externo,LE,Honda,Fit 2012 - 2016,Novo,1,Sala 03 - D2 - C2,"100,00",,Em estoque
+ITE-0435,7702271453,Moldura Paralama Traseiro,LE,Renault ,Oroch 2016 - 2018,Seminovo,1,Sala 03 - D2 - C2,"340,00",,Em estoque
+ITE-0436,2g5854731,Moldura Paralama Dianteiro,LE,VW,Nivus 2020 - 2026,Seminovo,1,Sala 03 - D2 - C2,"70,00",,Em estoque
+ITE-0437,5u7853502b,Moldura Paralama Dianteiro,LD,VW,Saveiro Cross G6,Usado,1,Sala 03 - D2 - C2,"100,00",,Em estoque
+ITE-0438,538480k070,Moldura Paralama Dianteiro,LE,Toyota,Hilux 2012 - 2015,Novo,1,Sala 03 - D2 - C2,"200,00",,Em estoque
+ITE-0439,71105t5nm5,Moldura Grade Dianteira,LD,Honda,Fit 2018 - 2021,Novo,1,Sala 03 - D2 - C2,"60,00",,Em estoque
+ITE-0440,1sb807258a,Moldura Paralama Dianteiro,LD,VW,Up Cross 2015 - 2021,Novo,1,Sala 03 - D2 - C2,"70,00",,Em estoque
+ITE-0441,100228081,Grade Churrasqueira,NA,Fiat,Mobi 2018 - 2022,Usado,1,Sala 03 - D2 - C2,"180,00",,Em estoque
+ITE-0442,52068675,Moldura Parachoque Traseiro,NA,Chevrolet,S10 2012 - 2024,Usado,1,Sala 03 - D2 - C2,"450,00",,Em estoque
+ITE-0443,5u7807863b,Guia Parachoque Traseiro,NA,VW,Saveiro G5 G6 G7,Usado,4,Sala 03 - D2 - C2,"120,00",,Em estoque
+ITE-0444,291201s100,Defletor Inferior Dianteiro Motor,NA,Hyundai,HB20 2012 - 2019,Novo,1,Sala 03 - D2 - C2,"110,00",,Em estoque
+ITE-0445,5u0820159b,Defletor Radiador,LE,VW,Gol / Saveiro 2017 - 2022,Novo,1,Sala 03 - D2 - C2,"50,00",,Em estoque
+ITE-0446,84504758,Defletor Radiador,LD,Chevrolet,S10 2021 - 2024,Novo,1,Sala 03 - D2 - C2,"120,00",,Em estoque
+ITE-0447,2gp121284a,Defletor Radiador,LD,VW,Nivus 2018 - 2024,Novo,1,Sala 03 - D2 - C2,"50,00",,Em estoque
+ITE-0448,533930k010,Guarnicao da Moldura Capo,NA,Toyota,Hilux 2018 - 2022,Novo,1,Sala 03 - D2 - C2,"150,00",,Em estoque
+ITE-0449,52036235,Defletor Superior ,NA,Fiat,Uno 2016 - 2021,Novo,1,Sala 03 - D2 - C2,"140,00",,Em estoque
+ITE-0450,215597164r,Quadro Defletor Radiador,NA,Renault ,Duster 2017 - 2019,Novo,1,Sala 03 - D2 - C2,"180,00",,Em estoque
+ITE-0451,52085587,Defletor Superior Radiador,NA,Chevrolet,Onix / Prisma 2013 - 2019,Novo,1,Sala 03 - D2 - C2,"90,00",,Em estoque
+ITE-0452,100248362,Moldura Painel Radio,NA,Jeep,Renegade 2015 - 2021,Novo,1,Sala 03 - D2 - C2,"120,00",,Em estoque
+ITE-0453,866301s700,Alma Parachoque Traseiro,NA,Hyundai,HB20 2013 - 2019,Novo,1,Sala 03 - D2 - C2,"320,00",,Em estoque
+ITE-0454,529601s100,Calota,NA,Hyundai,HB20 2015 - 2019,Novo,1,Sala 03 - Caixa 27 - E1,"120,00",Aro 15,Em estoque
+ITE-0455,ch001,Moldura Churrasqueira,NA,VW,Gol / Saveiro / Voyage G5,Novo,1,Sala 03 - Caixa 27 - E1,"100,00",,Em estoque
+ITE-0456,xxxx,Ponteira,LE,Toyota,Hilux 2016 - 2023,Novo,1,Sala 03 - Caixa 27 - E1,"300,00",,Em estoque
+ITE-0457,521630k050,Pisante Traseiro,LD,Toyota,Hilux 2016 - 2023,Novo,1,Sala 03 - Caixa 27 - E1,"80,00",retirado,Baixado
+ITE-0458,7116a3l6m100,Kit Spoiler Dianteiro,LD/LE,Honda,Hrv 2022 - 2024,Novo,1,Sala 03 - Caixa 27 - E1,"420,00",,Em estoque
+ITE-0459,167cpptau,Calota,NA,Fiat,Strada 2021 - 2024,Novo,2,Sala 03 - Caixa 27 - E1,"80,00",Aro 15 / com emblema,Em estoque
+ITE-0460,xxxx,Spoiler Dianteiro,NA,Fiat,Strada 2021 - 2026,Novo,1,Sala 03 - Caixa 27 - E1,"160,00",,Em estoque
+ITE-0461,1033,Friso Lateral,NA,VW,Saveiro G5,Novo,1,Sala 03 - Caixa 27 - E1,"50,00",,Em estoque
+ITE-0462,100190614,Friso Porta Dianteira,LE,Fiat,Siena 2012 - 2021,Novo,1,Sala 03 - Caixa 27 - E1,"70,00",,Em estoque
+ITE-0463,2078a,Jogo Guarnicao Lateral,LD/LE,Fiat,Strada 2005 - 2013,Novo,1,Sala 03 - Caixa 27 - E1,"80,00",,Em estoque
+ITE-0464,xxxx,Moldura Farol Auxiliar,NA,Hyundai,HB20,Usado,1,Sala 03 - Caixa 27 - E1,"150,00",,Em estoque
+ITE-0465,100184481,Maldura Farol Milha,LD,Fiat,Palio 2012 - 2017,Usado,1,Sala 03 - Caixa 27 - E1,"80,00",,Em estoque
+ITE-0466,94725566,Moldura Farol Auxiliar,LD,Chevrolet,S10 / Blazer 2012 - 2016,Usado,1,Sala 03 - Caixa 27 - E1,"80,00",baixa,Retirado
+ITE-0467,13206,Moldura Farol Milha,LD,FIat,Uno 2017,Usado,1,Sala 03 - Caixa 27 - E1,"80,00",,Em estoque
+ITE-0468,53283057,Moldura Farol Milha,LE,Jeep,Compas 2017 - 2021,Usado,1,Sala 03 - Caixa 27 - E1,"80,00",,Em estoque
+ITE-0469,100258912,Acabamento Friso Grade,NA,Fiat,Strada 2021 - 2024,Novo,1,Sala 03 - Caixa 27 - E1,"50,00",,Em estoque
+ITE-0470,75303tj0,Friso Moldura Porta Traseira,LD,Honda,Fita 2009 - 2014,Usado,1,Sala 03 - Caixa 27 - E1,"60,00",,Em estoque
+ITE-0471,75302tj0,Friso Moldura Porta Dianteira,LD,Honda,Fita 2009 - 2014,Usado,1,Sala 03 - Caixa 27 - E1,"70,00",,Em estoque
+ITE-0472,8191002010,Triangulo de Sinalizacao,NA,Toyota,xxxx,Usado,1,Sala 03 - Caixa 27 - E1,"80,00",,Em estoque
+ITE-0473,6ec807393a,Suporte Guia de Parachoque,LE,VW,Polo / Virtus 2018 - 2024,Novo,1,Sala 03 - Caixa 28 - A1,"70,00",,Em estoque
+ITE-0474,165930t170,Defletor Radiador,LD,Toyota,Corolla 2020 - 2025,Seminovo,1,Sala 03 - Caixa 28 - A1,"120,00",,Em estoque
+ITE-0475,878101s100,Moldura Coluna Traseira,LE,Hyundai,HB20S 2012 - 2019,Novo,1,Sala 03 - Caixa 28 - A1,"80,00",,Em estoque
+ITE-0476,c1bb17a881a,Guia Parachoque Traseiro,LD,Ford,Fiesta Hatch 2013 - 2019,Novo,1,Sala 03 - Caixa 28 - A1,"100,00",,Em estoque
+ITE-0477,5u0820159a,Defletor de Ar,LE,VW,Gol / Saveiro / Voyage G5,Seminovo,1,Sala 03 - Caixa 28 - A1,"40,00",,Em estoque
+ITE-0478,5u7807394,Guia Parachoque Traseiro,LD,VW,Saveiro G5 - G6 - G7,Seminovo,2,Sala 03 - Caixa 28 - A1,"40,00",,Em estoque
+ITE-0479,5261102340,Absorvedor Impacto Parachoque Dianteiro,NA,Toyota,Corolla 2015 - 2017,Novo,1,Sala 03 - C2 - B2,"150,00",,Em estoque
+ITE-0480,52119915,Absorvedor Impacto Parachoque Dianteiro,NA,Chevrolet,S10 / Blazer 2012 - 2024,Novo,1,Sala 03 - C2 - B2,"150,00",,Em estoque
+ITE-0481,5u6807439a,Absorvedor Impacto Parachoque Traseiro,NA,VW,Gol G5 - G6 - G7,Novo,1,Sala 03 - C2 - B2,"150,00",,Em estoque
+ITE-0482,dx51915469,Absorvedor Impacto Parachoque Dianteiro,LD,Fiat,Strada 2013 - 2020,Seminovo,2,Sala 03 - C2 - B2,"120,00",com avaria,Em estoque
+ITE-0483,5u0807239e,Absorvedor Impacto Parachoque Dianteiro,LE,VW,Gol / Voyage / Saveiro G7 G8,Novo,2,Sala 03 - C2 - B2,"60,00",,Em estoque
+ITE-0484,5u0807239,Absorvedor Impacto Parachoque Dianteiro,LE,VW,Gol / Voyage / Saveiro G7 G8,Novo,2,Sala 03 - C2 - B2,"60,00",,Em estoque
+ITE-0485,5u0807240,Absorvedor Impacto Parachoque Dianteiro,LD,VW,Gol / Voyage / Saveiro G7 G8,Novo,2,Sala 03 - C2 - B2,"60,00",,Em estoque
+ITE-0486,5u0807240e,Absorvedor Impacto Parachoque Dianteiro,LD,VW,Gol / Voyage / Saveiro G7 G8,Novo,2,Sala 03 - C2 - B2,"60,00",,Em estoque
+ITE-0487,5u0807239g,Absorvedor Impacto Parachoque Dianteiro,LE,VW,Gol / Voyage / Saveiro G7 G8,Novo,1,Sala 03 - C2 - B2,"60,00",,Em estoque
+ITE-0488,5u0807240g,Absorvedor Impacto Parachoque Dianteiro,LD,VW,Gol / Voyage / Saveiro G7 G8,Novo,1,Sala 03 - C2 - B2,"60,00",,Em estoque
+ITE-0489,6ea807454,Suporte Guia de Parachoque,LD,VW,Polo / Virtus 2018 - 2024,Novo,2,Sala 03 - Caixa 28 - A1,"40,00",,Em estoque
+ITE-0490,71140tmot000,Suporte Guia de Parachoque,LD,Honda,City 2009 - 2014,Novo,1,Sala 03 - Caixa 28 - A1,"120,00",,Em estoque
+ITE-0491,6ea805072b,Suporte Guia Farol Dianteiro,LD,VW,Polo / Virtus 2018 - 2024,Novo,2,Sala 03 - Caixa 28 - A1,"120,00",,Em estoque
+ITE-0492,6ea805071b,Suporte Guia Farol Dianteiro,LE,VW,Polo / Virtus 2018 - 2024,Novo,1,Sala 03 - Caixa 28 - A1,"120,00",,Em estoque
+ITE-0493,5257502150,Guia Parachoque Traseiro,LD,Toyota,Corolla 2015 - 2019,Novo,1,Sala 03 - Caixa 28 - A1,"90,00",,Em estoque
+ITE-0494,94761396,Trilho Guia Parachoque Traseiro,LE,Chevrolet,Montana 2011 - 2020,Novo,1,Sala 03 - Caixa 28 - A1,"90,00",,Em estoque
+ITE-0495,525760k020,Suporte Guia Parachoque Traseiro,LE,Toyota,SW4 2005 - 2011,Novo,1,Sala 03 - Caixa 28 - A1,"100,00",,Em estoque
+ITE-0496,100204940,Moldura Parachoque Dianteiro,NA,Fiat,Strada 2014 - 2020,Novo,1,Sala 03 - Caixa 28 - A1,"180,00",,Em estoque
+ITE-0497,865171s000,Suporte Guia Farol Dianteiro,LE,Hyundai,HB20 2013 - 2019,Novo,1,Sala 03 - Caixa 28 - A1,"70,00",,Em estoque
+ITE-0498,68274688ae,Kit Suporte Lateral Parachoque Dianteiro,LD/LE,RAM,1500 2019 - 2024,Novo,1,Sala 03 - Caixa 28 - A1,"60,00",,Em estoque
+ITE-0499,5257602150,Guia Parachoque Traseiro,LE,Toyota,Corolla 2015 - 2019,Novo,1,Sala 03 - Caixa 28 - A1,"90,00",,Em estoque
+ITE-0500,735478951,Break Light,NA,Fiat,Uno 2004 - 2012,Novo,1,Sala 03 - Caixa 28 - A1,"140,00",,Em estoque
+ITE-0501,5257602240,Guia Parachoque Traseiro,LE,Toyota,Corolla 2020 - 2025,Novo,1,Sala 03 - Caixa 28 - A1,"120,00",,Em estoque
+ITE-0502,ds7317a882ae,Suporte Guia Parachoque Traseiro,LE,Ford,Fusion 2013,Novo,1,Sala 03 - Caixa 28 - A1,"140,00",,Em estoque
+ITE-0503,52140276,Guia Parachoque Traseiro,LE,Chevrolet,Onix / Prisma 2017 - 2019,Novo,1,Sala 03 - Caixa 28 - A1,"60,00",,Em estoque
+ITE-0504,622228612r,Guia Parachoque Dianteiro,LD,Renault ,Duster 2021 - 2025,Novo,1,Sala 03 - Caixa 28 - A1,"70,00",,Em estoque
+ITE-0505,jb3z17a870b1x,Guia Parachoque Dianteiro,LE,Ford,Ranger 2019 - 2023,Novo,1,Sala 03 - Caixa 28 - A1,"100,00",,Em estoque
+ITE-0506,52037595,Guia Parachoque Dianteiro,LE,Chevrolet,S10 2012 - 2016,Novo,1,Sala 03 - Caixa 28 - A1,"110,00",,Baixado
+ITE-0507,6ea807393,Guia Parachoque Traseiro,LE,VW,Polo 2018 - 2022,Novo,1,Sala 03 - Caixa 28 - A1,"50,00",,Em estoque
+ITE-0508,620438971r,Suporte Parachoque Dianteiro,LE,Renault ,Master 2019 - 2026,Novo,1,Sala 03 - Caixa 28 - A1,"120,00",,Em estoque
+ITE-0509,ek1410,Guia Parachoque Dianteiro,LE,Toyota,Hilux / SW4 2016,Novo,1,Sala 03 - Caixa 28 - A1,"100,00",,Em estoque
+ITE-0510,5u7807393,Guia Parachoque Traseiro,LE,VW,Saveiro G5 - G6 - G7,Seminovo,2,Sala 03 - Caixa 28 - A1,"40,00",,Em estoque
+ITE-0511,52133291,Suporte Guia Parachoque Dianteiro,LE,Chevrolet,Spin 2013 - 2018,Novo,1,Sala 03 - Caixa 28 - A1,"90,00",,Em estoque
+ITE-0512,52085667,Suporte Parachoque Dianteiro,LE,Chevrolet,S10 2017 - 2021,Novo,1,Sala 03 - Caixa 28 - A1,"100,00",,Em estoque
+ITE-0513,850456714r,Guia Suporte Parachoque Traseiro,LE,Renault ,Kwid 2017 - 2023,Novo,1,Sala 03 - Caixa 28 - A1,"120,00",,Em estoque
+ITE-0514,5u0201827,Suporte Filtro Canister,NA,VW,Gol / Voyage / Saveiro G5 G6 G7 G8,Novo,1,Sala 03 - Caixa 28 - A1,"50,00",,Em estoque
+ITE-0515,5211602520,Guia Parachoque Dianteiro,LE,Toyota,Corolla 2019 - 2020,Novo,1,Sala 03 - Caixa 28 - A1,"90,00",,Em estoque
+ITE-0516,02t911021e,Motor de Partida,NA,VW,Gol / Fox / Polo / Saveiro ,Novo,1,Sala 03 - A2,"900,00",,Em estoque
+ITE-0517,e3b514b321ad,Modulo Airbag,NA,Ford,Ka 2014 - 2022,Novo,1,Sala 03 - A2,"240,00",,Em estoque
+ITE-0518,51984065,Alternador,NA,Fiat,Mobi / Argo / Pulse / Strada / Cronos / Fastback / Uno,Novo,1,Sala 03 - A2,"850,00",,Em estoque
+ITE-0519,520868640,Coxim Calço Motor,LD,Fiat,Argo / Cronos / Strada Firefly,Novo,1,Sala 03 - A2,"250,00",,Em estoque
+ITE-0520,623368300e,Cinto Traseiro,LD,Chevrolet,S10 2025,Novo,1,Sala 03 - A2,"220,00",,Em estoque
+ITE-0521,xxxx,Kit Sensor de Estacionamento,NA,Honda ,HRV 2016 - 2021,Usado,1,Sala 03 - A2,"0,00",,Em estoque
+ITE-0522,5u0422154e,Bomba de Direção Hidraulica,NA,VW,Gol / Saveiro / Voyage 2017,Novo,1,Sala 03 - A2,"800,00",,Em estoque
+ITE-0523,55496663,Valvula Termostatica,NA,Chevrolet,Onix / Tracker / Montana 2020 - 2024,Novo,1,Sala 03 - A2,"180,00",,Em estoque
+ITE-0524,5u0903025h,Alternador,NA,VW,Fox / Gol / Saveiro / Voyage 2013 - 2023,Novo,1,Sala 03 - A2,"1.000,00",,Em estoque
+ITE-0525,xxxx,Manga de Eixo,LE,Renault ,Kwid 2021 - 2025,Novo,1,Sala 03 - A2,"550,00",,Em estoque
+ITE-0526,402107935r,Rolamento de Roda Dianteiro,NA,Renault ,Kwid 2022 - 2026,Novo,1,Sala 03 - A2,"300,00",,Em estoque
+ITE-0527,485202939r,Terminal de Direção,NA,Renault ,Kwid 2018 - 2025,Novo,1,Sala 03 - Caixa 29 - A2,"140,00",,Em estoque
+ITE-0528,xxxx,Kit Junta Homocinetica Externa Dianteira,NA,Chevrolet,Onix / Prisma 2020,Novo,1,Sala 03 - A2,"200,00",,Em estoque
+ITE-0529,5211826310,Modulo Airbag,NA,Fiat,Strada 2020 - 2024,Novo,1,Sala 03 - A2,"500,00",,Em estoque
+ITE-0530,863811s000,Adesivo Coluna Traseira,LE,Hyundai,HB20 2012 - 2020,Novo,1,Sala 03 - A2,"80,00",,Em estoque
+ITE-0531,5u7945106b,Refletor Parachoque Traseiro,LD,VW,Saveiro / Gol 2017 - 2022,Novo,1,Sala 03 - A2,"40,00",,Em estoque
+ITE-0532,8k0941597f,Modulo Reator Farol Xenon,NA,VW,Amarok / Touareg / New Beetle,Novo,1,Sala 03 - A2,"220,00",,Em estoque
+ITE-0533,4g0907697f,Modulo Reator LED,NA,VW,Passat / Amarok / Golf / CC / Audi,Novo,1,Sala 03 - A2,"320,00",DRL,Em estoque
+ITE-0534,283120384r,Microfone Teto,NA,Renault ,Sandero / Logan / Duster / Captur 2020,Novo,1,Sala 03 - A2,"80,00",,Em estoque
+ITE-0535,51942933,Lanterna Pisca Lateral Paralama,LD/LE,Fiat,Linea 2009 - 2016,Novo,1,Sala 03 - A2,"50,00",,Em estoque
+ITE-0536,46784767,Trava Tampa Combustivel,NA,Fiat,Uno / Palio / Siena / Strada 2001 - 2017,Novo,1,Sala 03 - A2,"80,00",,Em estoque
+ITE-0537,7090814001,Terminal de Direção,LE,Fiat,Argo 2017 - 2023,Novo,1,Sala 03 - A2,"80,00",,Em estoque
+ITE-0538,cn159030ca,Tampa do Bocal Tanque,NA,Ford,Ka 2014 - 2022,Novo,1,Sala 03 - Caixa 29 - A2,"100,00",,Em estoque
+ITE-0539,e3b554280b62aa,Grade Difusor de Ar Traseira,NA,Ford,Ka 2014 - 2022,Novo,1,Sala 03 - A2,"100,00",,Em estoque
+ITE-0540,100233082,Porta Objeto,NA,Fiat,Mobi 2017 - 2021,Novo,1,Sala 03 - A2,"120,00",,Em estoque
+ITE-0541,52126302,Magueria Retorno Agua,NA,Fiat,Uno / Mobi / Strada / Argo / Cronos / Pulse,Novo,1,Sala 03 - A2,"50,00",,Em estoque
+ITE-0542,52208163,Duto de Filtro de Ar,NA,Fiat,Uno / Palio / Siena / Strada ,Novo,3,Sala 03 - A2,"110,00",,Em estoque
+ITE-0543,5u0819728,Difusor de Ar,LE,VW,Gol / Saveiro / Voyage G7 G8,Novo,1,Sala 03 - A2,"140,00",,Em estoque
+ITE-0544,68442393ae,Modulo Sensor Ponto Cego Lanterna Traseiro,NA,RAM,2500 / 3500 2020 - 2024,Usado,1,Sala 03 - Caixa 30 - A2,"520,00",,Em estoque
+ITE-0545,b499970d,Modulo Reator LED DRL,LE,Fiat,Pulse 2021 - 2026,Usado,1,Sala 03 - Caixa 30 - A2,"450,00",,Em estoque
+ITE-0546,48660030rh,Modulo Reator Farol LED,LD,Chevrolet,S10 2016 - 2022,Usado,2,Sala 03 - Caixa 30 - A2,"500,00",,Em estoque
+ITE-0547,cn20000129,Modulo Reator Farol LED,LD,Honda,City 2022 - 2024,Usado,1,Sala 03 - Caixa 30 - A2,"300,00",,Em estoque
+ITE-0548,ph2drlpstnlamv04,Modulo Reator Farol LED,LE,Renault ,Kwid 2022 - 2025,Usado,1,Sala 03 - Caixa 30 - A2,"100,00",,Em estoque
+ITE-0549,8596702020,Modulo Reator Farol LED,NA,Toyota,Hilux / SW4 / Corolla / Camry 2014 - 2022,Usado,1,Sala 03 - Caixa 30 - A2,"120,00",,Em estoque
+ITE-0550,5q0919275b,Sensor Estacionamento,NA,VW,xxxx,Novo,1,Sala 03 - Caixa 31 - A2,"80,00",,Em estoque
+ITE-0551,13586947,Sensor Airbag Frontal,NA,Chevrolet,S10 / Blazer 2017 - 2025,Novo,1,Sala 03 - Caixa 31 - A2,"170,00",,Em estoque
+ITE-0552,264709249r,Luz Porta Malas,NA,Renault ,Logan / Sandero / Duster,Novo,1,Sala 03 - Caixa 31 - A2,"135,00",,Em estoque
+ITE-0553,521684840,Modulo Airbag,NA,Fiat,Strada / Argo / Cronos / Pulse / Fastback,Usado,1,Sala 03 - Caixa 31 - A2,"500,00",,Em estoque
+ITE-0554,1sb807183,Suporte Guia Parachoque Dianteiro,LE,VW,Up 2014 - 2021,Novo,1,Sala 03 - Caixa 31 - A2,"90,00",,Em estoque
+ITE-0555,817300d051,Pisca Seta Lateral Paralama,LD,Toyota,Etios 2012 - 2020,Novo,1,Sala 03 - Caixa 31 - A2,"40,00",,Em estoque
+ITE-0556,52007841,Modulo Airbag,NA,Fiat,Siena / Palio 2012 - 2021,Usado,1,Sala 03 - Caixa 31 - A2,"300,00",,Em estoque
+ITE-0557,5z0959655,Modulo Airbag,NA,VW,Fox / SpaceFox 2010 - 2020,Usado,1,Sala 03 - Caixa 31 - A2,"300,00",,Em estoque
+ITE-0558,34d959655,Modulo Airbag,NA,VW,Gol / Voyage / Saveiro G6,Usado,1,Sala 03 - Caixa 31 - A2,"300,00",,Em estoque
+ITE-0559,89257499300,Modulo Ventoinha,NA,Toyota,Corolla 2014 - 2018,Usado,1,Sala 03 - Caixa 31 - A2,"160,00",,Em estoque
+ITE-0560,4860902201,Batente Coxim Amortecedor Dianteiro,NA,Toyota,Corolla 2008 - 2010,Usado,1,Sala 03 - Caixa 32 - A2,"120,00",,Em estoque
+ITE-0561,10080017,Cabo Acelerador,NA,Honda ,Biz 2009 - 2020,Novo,1,Sala 03 - Caixa 32 - A2,"40,00",,Em estoque
+ITE-0562,2g0998225,Jogo Reparo Farol,LE,VW,Polo / Virtus 2018 - 2020,Novo,1,Sala 03 - Caixa 32 - A2,"50,00",,Em estoque
+ITE-0563,8200599554,Dobradiça Porta Dianteira,LE,Renault ,Logan / Sandero / Duster,Novo,2,Sala 03 - Caixa 32 - A2,"50,00",,Em estoque
+ITE-0564,7pk1515,Correia Poly-V Alternador,NA,Toyota,Hilux / SW4 2005 - 2016,Novo,1,Sala 03 - Caixa 32 - A2,"70,00",,Em estoque
+ITE-0565,8201108350,Barra Axial ,LD,Renault ,Duster / Oroch ,Novo,1,Sala 03 - Caixa 32 - A2,"250,00",,Em estoque
+ITE-0566,52209420,Dobradiça Tampa Caçamba,NA,Fiat,Strada 2021 - 2025,Novo,1,Sala 03 - Caixa 32 - A2,"90,00",,Em estoque
+ITE-0567,8201108332,Terminal de Direção,LD,Renault ,Duster / Oroch / Capture 2015 - 2021,Novo,1,Sala 03 - Caixa 32 - A2,"130,00",,Em estoque
+ITE-0568,8200599553,Dobradiça Superior Porta Dianteira,LE,Renault ,Logan / Sandero / Duster,Novo,1,Sala 03 - Caixa 32 - A2,"50,00",,Em estoque
+ITE-0569,7356965660,Botao Comando Farol,NA,Jeep,Renegade 2018 - 2021,Novo,1,Sala 03 - Caixa 32 - A2,"200,00",,Em estoque
+ITE-0570,68417920aa,Modulo Sensor RadarVelocidade,NA,Jeep,Compass 2016 - 2022,Novo,1,Sala 03 - Caixa 32 - A2,"1.200,00",,Em estoque
+ITE-0571,81230m7010,Trava Tampa Porta Malas,NA,Hyundai,HB20 2020 - 2026,Novo,1,Sala 03 - Caixa 32 - A2,"140,00",Elétrico,Em estoque
+ITE-0572,84949112,Antena Radio,NA,Chevrolet,S10 2021 - 2024,Novo,1,Sala 03 - Caixa 32 - A2,"100,00",,Em estoque
+ITE-0573,520057590,Maquina Vidro Dianteiro,NA,Fiat,Mobi 2016 - 2024,Usado,1,Sala 03 - Caixa 33 - B1,"200,00",,Em estoque
+ITE-0574,032103383n,Junta de Cabeçote ,NA,VW,Gol / Golf / Kombi ,Novo,1,Sala 03 - Caixa 33 - B1,"150,00",,Em estoque
+ITE-0575,51945854,Defletor Coletor de Escape,NA,Fiat,Strada / Palio / Uno / Mobi,Seminovo,1,Sala 03 - Caixa 33 - B1,"100,00",,Em estoque
+ITE-0576,81784487,Bandeja,LD,Fiat,Palio 2001 - 2017,Usado,1,Sala 03 - Caixa 33 - B1,"120,00",,Em estoque
+ITE-0577,52177985,Bandeja Balança Dianteira,LD,Fiat,Argo 2017 - 2025,Usado,1,Sala 03 - Caixa 33 - B1,"200,00",,Em estoque
+ITE-0578,sl156,Bieleta Dianteira,LD/LE,Peugeot,207 / Citroen,Novo,2,Sala 03 - Caixa 33 - B1,"50,00",,Em estoque
+ITE-0579,1720499c,Bandeja Suspenção,LE,Renault ,Kwid 2018 - 2025,Novo,1,Sala 03 - Caixa 33 - B1,"150,00",,Em estoque
+ITE-0580,631232706r,Suporte Paralama,LE,Renault ,Master 2013 - 2019,Novo,1,Sala 03 - Caixa 33 - B1,"450,00",,Em estoque
+ITE-0581,66184,Articulador Axial,NA,Ford,KA / Fiesta / Ecosport 2003 - 2012,Novo,1,Sala 03 - Caixa 33 - B1,"50,00",,Em estoque
+ITE-0582,51963442,Vareta / Haste Capo,NA,Fiat,Toro 2016 - 2025,Novo,1,Sala 03 - Caixa 34 - B1,"130,00",,Em estoque
+ITE-0583,ac440,Kit Suporte Parachoque Traseiro,LD/LE,Toyota,Hilux 2005 - 2015,Novo,2,Sala 03 - Caixa 34 - B1,"300,00",,Em estoque
+ITE-0584,645200d040,Dobradiça Porta Malas,LE,Toyota,Etios 2013 - 2021,Usado,2,Sala 03 - Caixa 34 - B1,"180,00",,Em estoque
+ITE-0585,645100d040,Dobradiça Porta Malas,LD,Toyota,Etios 2013 - 2021,Usado,2,Sala 03 - Caixa 34 - B1,"180,00",,Em estoque
+ITE-0586,6450302110,Dobradiça Porta Malas,NA,Toyota,Corolla 2008 - 2016,Usado,1,Sala 03 - Caixa 34 - B1,"140,00",,Em estoque
+ITE-0587,7799621,Dobradiça Capo,LE,Fiat,Palio / Siena / Strada ,Usado,1,Sala 03 - Caixa 34 - B1,"80,00",,Em estoque
+ITE-0588,7799620,Dobradiça Capo,LD,Fiat,Palio / Siena / Strada ,Usado,1,Sala 03 - Caixa 34 - B1,"80,00",,Em estoque
+ITE-0589,94747619,Dobradiça Capo,LD,Chevrolet,Onix / Prisma 2013 - 2019,Usado,2,Sala 03 - Caixa 34 - B1,"150,00",,Em estoque
+ITE-0590,6ea823302,Dobradiça Capo,LD,VW,Polo 2018 - 2024,Usado,1,Sala 03 - Caixa 34 - B1,"80,00",,Em estoque
+ITE-0591,6ea823301,Dobradiça Capo,LD,VW,Polo 2018 - 2024,Usado,1,Sala 03 - Caixa 34 - B1,"80,00",,Em estoque
+ITE-0592,94747618,Dobradiça Capo,LE,Chevrolet,Onix / Prisma 2013 - 2019,Usado,1,Sala 03 - Caixa 34 - B1,"150,00",,Em estoque
+ITE-0593,52051920,Mangueira / Duto Filtro de Ar,NA,Chevrolet,S10 / Blazer 2012 - 2026,Novo,1,Sala 03 - Caixa 35 - B1,"320,00",,Baixado
+ITE-0594,52034775,Tubo Mangueira Ar Condicionado,NA,Fiat ,Strada 2013 - 2020,Novo,2,Sala 03 - Caixa 35 - B1,"420,00",,Em estoque
+ITE-0595,bc4454500760,Tubo Mangueira Ar Condicionado,NA,Toyota,Corolla 2015 - 2018,Usado,1,Sala 03 - Caixa 35 - B1,"100,00",,Em estoque
+ITE-0596,924906293r,Mangueria Ar Condicionado,NA,Renault ,Master 2013 - 2022,Novo,1,Sala 03 - Caixa 35 - B1,"300,00",,Em estoque
+ITE-0597,52040892,Mangueria Ar Condicionado,NA,Fiat,Strada 2014 - 2019,Novo,1,Sala 03 - Caixa 35 - B1,"219,00",,Em estoque
+ITE-0598,5u0820741,Mangueira Condensador Ar Condicionado,NA,VW,Gol / Polo / Fox / Saveiro G5,Novo,1,Sala 03 - Caixa 35 - B1,"130,00",,Em estoque
+ITE-0599,5u0820721d,Mangueria Ar Condicionado,NA,VW,Gol / Saveiro / Voyage 2017 - 2022,Novo,1,Sala 03 - Caixa 35 - B1,"140,00",,Em estoque
+ITE-0600,846501s150ra5,Moldura Display Alavanca Cambio ,NA,Hyundai,HB20 2016 - 2019,Novo,1,Sala 03 - Caixa 35 - B1,"300,00",,Em estoque
+ITE-0601,6446102230,Guarnição Borracha Mala,NA,Toyota,Corolla 2015 - 2019,Novo,1,Sala 03 - Caixa 35 - B1,"300,00",,Em estoque
+ITE-0602,51889752,Guarnição Borracha Vidro Traseiro,NA,Fiat,Uno 2001 - 2008,Usado,1,Sala 03 - Caixa 35 - B1,"0,00",,Em estoque
+ITE-0603,821301s000,Guarnição Borracha Porta Dianteira,LE,Hyundai,HB20 2013 - 2019,Novo,1,Sala 03 - Caixa 35 - B1,"300,00",,Em estoque
+ITE-0604,5g0823707,Borracha Vedação Capo,NA,VW,Virtus 2018 - 2023,Novo,1,Sala 03 - Caixa 35 - B1,"60,00",,Em estoque
+ITE-0605,xxxx,Borracha Porta ,LE,Renault ,Oroch  ,Usado,1,Sala 03 - Caixa 35 - B1,"0,00",,Em estoque
+ITE-0606,678810d060,Guarnição Vedaçao Mala,NA,Toyota,Etios Hatch 2012 - 2021,Novo,1,Sala 03 - Caixa 35 - B1,"300,00",,Em estoque
+ITE-0607,831301s100,Guarnição Vedaçao Porta Traseira,LE,Hyundai,HB20 2012 - 2019,Novo,1,Sala 03 - Caixa 35 - B1,"400,00",,Em estoque
+ITE-0608,xxxx,Borracha Porta Vidro ,LD,Chevrolet,Onix 2014,Usado,1,Sala 03 - Caixa 35 - B1,"0,00",,Em estoque
+ITE-0609,xxxx,Borracha Porta Vidro ,LD,Nissan,Livina,Usado,1,Sala 03 - Caixa 35 - B1,"0,00",,Em estoque
+ITE-0610,82140m4000,Borracha Guarnição Porta Dianteira,LD,Hyundai,Creta 2017 - 2025,Novo,1,Sala 03 - Caixa 35 - B1,"300,00",,Em estoque
+ITE-0611,2p0920805s,Painel Instrumentos,NA,VW,Delivery ,Usado,1,Sala 03 - B1,"3.000,00",,Em estoque
+ITE-0612,xxxx,Coletor de Admissão,NA,Hyundai,Creta 2021 - 2025,Usado,1,Sala 03 - Caixa 36 - C1,"0,00",Avariado 1.6 2.0,Em estoque
+ITE-0613,283112b320,Coletor de Admissão,NA,Hyundai,HB20 2012 - 2019,Seminovo,1,Sala 03 - Caixa 36 - C1,"250,00",,Em estoque
+ITE-0614,51898495,Caixa de Filtro de Ar,NA,Fiat,Palio / Strada / Siena / Doblo / Bravo,Seminovo,1,Sala 03 - Caixa 36 - C1,"400,00",,Em estoque
+ITE-0615,04c133201k,Coletor de Admissão,NA,VW,Gol / Polo / Fox / Up / Virtus / Voyage,Seminovo,1,Sala 03 - Caixa 36 - C1,"600,00",3 cilindros 1.0,Em estoque
+ITE-0616,04e129712bc,Coletor de Admissão,NA,VW,Gol / Polo / Fox / TCross / Virtus / Voyage,Seminovo,1,Sala 03 - Caixa 36 - C1,"700,00",1.6,Em estoque
+ITE-0617,9828382980,Reservatorio Parabrisa,NA,Peugeot,208 2021 - 2024,Seminovo,1,Sala 03 - Caixa 36 - C1,"360,00",Sem tampa,Em estoque
+ITE-0618,2gm955448b,Reservatorio Parabrisa,NA,VW,TCross 2019 - 2026,Usado,1,Sala 03 - Caixa 36 - C1,"200,00",Sem tampa / Tubo solto,Em estoque
+ITE-0619,xxxx,Jogo Coifa Homocinetica,NA,Chevrolet,Cobalt / Onix / Prisma / Spin,Novo,1,Sala 03 - Caixa 36 - C1,"50,00",,Em estoque
+ITE-0620,e3b5a27936a,Bocal Combustivel,NA,Ford,Ka 2014 - 2021,Usado,1,Sala 03 - Caixa 36 - C1,"0,00",Sem tampa,Em estoque
+ITE-0621,5u0820160a,Defletor Ar Radiador,LD,VW,Gol / Voyage / Saveiro 2009 - 2016,Novo,2,Sala 03 - Caixa 36 - C1,"30,00",,Em estoque
+ITE-0622,165950t210,Defletor Ar Radiador,LE,Toyota,Corolla 2019 - 2023,Novo,1,Sala 03 - Caixa 36 - C1,"120,00",,Em estoque
+ITE-0623,2828504810,Mangueira Intercooler,NA,Hyundai,HB20 2020 - 2024,Novo,1,Sala 03 - Caixa 36 - C1,"80,00",,Em estoque
+ITE-0624,2828304810,Mangueira Intercooler,NA,Hyundai,HB20 2020 - 2024,Usado,1,Sala 03 - Caixa 36 - C1,"80,00",Avariado,Em estoque
+ITE-0625,8200310579,Maçaneta Interna Porta Dianteira,LD,Renault ,Master 2016 - 2018,Novo,1,Sala 03 - Caixa 36 - C1,"0,00",,Em estoque
+ITE-0626,52112623,Coifa Caixa de Direção,NA,Chevrolet,Onix / Joy / Cobalt / Prisma / Spin 2017 - 2019,Novo,1,Sala 03 - Caixa 36 - C1,"0,00",,Em estoque
+ITE-0627,51958634,Tampa Tanque Combustivel,NA,Fiat,Strada 2013 - 2020,Usado,1,Sala 03 - Caixa 36 - C1,"100,00",,Em estoque
+ITE-0628,52022890,Reservatorio Parabrisa,NA,Fiat,Argo / Cronos / Strada / Mobi 2017 - 2021,Novo,1,Sala 03 - Caixa 36 - C1,"0,00",tampinha quebrada,Em estoque
+ITE-0629,52092365,Moldura Farol Neblina,LE,Chevrolet,Onix / Prisma 2017 - 2019,Seminovo,1,Sala 03 - Caixa 36 - C1,"30,00",,Em estoque
+ITE-0630,52156301,Acabamento Lateral Retrovisor,LD,Chevrolet,Onix / Prisma / Joy 2013 - 2019,Novo,1,Sala 03 - Caixa 36 - C1,"60,00",,Em estoque
+ITE-0631,1sb853665lgru,Grade Ventilação Dianteira,NA,VW,Up 2017+,Novo,1,Sala 03 - C2 - B2,"400,00",,Em estoque
+ITE-0632,98610bw000,Reservatorio Parabrisa,NA,Hyundai,Creta 2022 - 2024,Novo,1,Sala 03 - Caixa 36 - C1,"480,00",,Em estoque
+ITE-0633,ab3921405c46,Portinhola Combustivel,NA,Ford,Ranger 2012 - 2017,Novo,1,Sala 03 - Caixa 37,"200,00",,Em estoque
+ITE-0634,e3b5a405a02ad,Portinhola Combustivel,NA,Ford,Ka 2015 - 2021,Novo,1,Sala 03 - Caixa 37,"100,00",,Em estoque
+ITE-0635,13577115,Dobradiça Superior Porta Dianteira,LE,Chevrolet,Onix 2013 - 2021,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0636,68085761ab,Alavanca Abertura Capo ,NA,Jeep,Renegade / RAM 2015 - 2023,Novo,1,Sala 03 - Caixa 37,"200,00",,Em estoque
+ITE-0637,52137781,Limitador / Liame Porta Dianteira ,NA,Chevrolet,S10 / Blazer 2012 - 2026,Novo,1,Sala 03 - Caixa 37,"130,00",,Em estoque
+ITE-0638,52072865,Suporte inferior do farol dianteiro,LD,Fiat,Argo / Cronos 2018+,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0639,2g0998226,Kit Reparo Farol,LD,VW,Polo / Virtus 2018 - 2022,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0640,90052801,Mola Retorno Capo,NA,Chevrolet,Celta / Corsa / Prisma / Monta / Vectra / Astra / Monza / Chevette / Omega,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0641,522020k100,Kit Coxim Dianteiro Inferior Cabine,LD/LE,Toyota,Hilux 2006 - 2016,Novo,1,Sala 03 - Caixa 37,"180,00",,Em estoque
+ITE-0642,5q0820774,Braçadeira Compressor de Ar,NA,VW,Polo / Virtus / Golf / Jetta / Tiguan,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0643,52072872,Suporte inferior farol de milha,LE,Fiat,Argo / Cronos 2018+,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0644,52005840,Haste Vareta Capo,NA,Fiat,Mobi / Strada 2020 + ,Novo,1,Sala 03 - Caixa 37,"50,00",,Em estoque
+ITE-0645,5qf803219a,Suporte Trava Caixa Bateria,NA,VW,Polo / NIvus / TCross / Virtus / Tera / Taos,Novo,1,Sala 03 - Caixa 37,"90,00",,Em estoque
+ITE-0646,26694130,Batente Trava Mala,NA,Chevrolet,Onix / Prisma 2020 - 2026,Novo,1,Sala 03 - Caixa 37,"80,00",,Em estoque
+ITE-0647,535100k361,Fechadura Elétrica Capo,NA,Toyota,Hilux / SW4 2005 - 2020,Novo,1,Sala 03 - Caixa 37,"500,00",,Em estoque
+ITE-0648,l120102,Dobradiça Porta Traseira,LE,Hyundai,HB20 2013 - 2019,Novo,1,Sala 03 - Caixa 37,"70,00",,Em estoque
+ITE-0649,479601367r,Suporte Flexivel Traseiro,LE,Renault ,Oroch 2023,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0650,693500d120,Fechadura Mala,NA,Toyota,Etios Hatch 2012 - 2021,Novo,1,Sala 03 - Caixa 37,"170,00",,Em estoque
+ITE-0651,26384440,Fechadura Tampa Traseira,NA,Chevrolet,Onix 2020 - 2025,Novo,1,Sala 03 - Caixa 37,"300,00",,Em estoque
+ITE-0652,94735744,Trava Secundaria Capo,NA,Chevrolet,Corsa / Classic 2011 - 2017,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0653,100271137,Tampão Parachoque Dianteiro,NA,Fiat,Toro 2022 - 2025,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0654,51792084,Fechadura Inferior Capo,NA,Fiat,Fiorino / Uno / Palio / Siena / Strada 2008 - 2016,Novo,2,Sala 03 - Caixa 37,"80,00",,Em estoque
+ITE-0655,26248176,Acabamento Externo Maçaneta,LD,Chevrolet,Onix / Tracker / Montana 2020 - 2025,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0656,51732118,Batente Mala,NA,Fiat,Palio / Siena / Uno 2004 - 2013,Novo,1,Sala 03 - Caixa 37,"50,00",,Em estoque
+ITE-0657,5u1823533a,Puxador Alavanca Interna Mala,NA,VW,Fox / Gol / Voyage 2009 - 2021,Novo,1,Sala 03 - Caixa 37,"0,00",,Em estoque
+ITE-0658,52096969,Braço Suporte Parachoque Dianteiro,LE,Chevrolet,Onix / Prisma 2013 - 2021,Novo,1,Sala 03 - Caixa 37,"70,00",,Em estoque
+ITE-0659,520888630,Coxim de Motor ,LD,Fiat,Argo / Mobi 2017 - 2025,Seminovo,1,Sala 03 - Caixa 34 - B1,"300,00",,Em estoque
+ITE-0660,W5575,Farol,LE,Nissan,Frontier 2023 - 2025,Usado,1,Sala 01,"3.000,00",LED,Em estoque
+ITE-0661,2457,Farol,LD,Toyota ,Corolla 2020 - 2026,Usado,1,Sala 01,"300,00",Avariado,Em estoque
+ITE-0662,161006,Farol,LD,Fiat,Strada / Palio 2016 - 2019,Usado,1,Sala 01,"900,00",LED / Avariado,Em estoque
+ITE-0663,CH3AA,Farol,LD,Ford,Ka 2014 - 2021,Usado,1,Sala 01,"0,00",Avariado,Em estoque
+ITE-0664,93376393,Farol,LD,Chevrolet ,Meriva 2003 - 2012,Usado,1,Sala 01,"400,00",,Em estoque
+ITE-0665,xxxx,Farol,LE,Toyota ,Hilux 2021 - 2026,Usado,1,Sala 01,"1.000,00",LED / Avariado,Em estoque
+ITE-0666,52095428,Farol,LE,Chevrolet ,Spin 2013 - 2018,Usado,1,Sala 01,"0,00",Avariado ,Em estoque
+ITE-0667,55112819aa,Farol,LE,Jeep,Compass 2016 - 2021,Usado,1,Sala 01,"1.500,00",LED,Em estoque
+ITE-0668,5u7941008b,Farol,LD,VW,Gol / Saveiro / Voyage G7 G8,Usado,1,Sala 01,"1.000,00",,Em estoque
+ITE-0669,6811700k45000,Farol,LE,Toyota ,Hilux 2012 - 2015,Usado,1,Sala 01,"500,00",,Em estoque
+ITE-0670,xxxx,Lanterna ,LD,Toyota ,Hilux 2021 - 2026,Usado,1,Sala 01,"200,00",trincado,Em estoque
+ITE-0671,xxxx,Lanterna,LE,Toyota,Hilux 2016 - 2024,Usado,1,Sala 01,"200,00",com lampada,Em estoque
+ITE-0672,xxxx,Lanterna,LE,Toyota,Hilux 2016 - 2024,Usado,1,Sala 01,"200,00",Sem lampada,Em estoque
+ITE-0673,p55112683ad,Lanterna,LE,Jeep,Compass 2017 - 2021,Usado,1,Sala 01,"800,00",Lanterna,Em estoque
+ITE-0674,xxxx,Lanterna,LD,Honda,Civic 2008 - 2011,Usado,1,Sala 01,"200,00",trincado,Em estoque
+ITE-0675,xxxx,Lanterna,LD,Honda,Civic 2008 - 2011,Usado,1,Sala 01,"200,00",trincado,Em estoque
+ITE-0676,51737990,Kit Fechadura,NA,Fiat,Uno 2004 - 2012,Novo,1,Sala 03 - Caixa 37,"450,00",,Em estoque
+ITE-0677,6462106080,Batente Fechadura,NA,Toyota,Corolla 2015 - 2019,Novo,1,Sala 03 - A2,"110,00",,Em estoque
+ITE-0678,7897707501649,Jogo Cabo de Vela,NA,VW,Gol / Fox / Polo / Voyage G4 G5,Novo,1,Sala 03 - A2,"250,00",,Em estoque
+ITE-0679,46456660,Terminal de Direção,LD,Fiat,Palio / Siena / Strada / Uno / Fiorino,Novo,1,Sala 03 - A2,"40,00",,Em estoque
+ITE-0680,9008036149,Rolamento de Roda Dianteiro,NA,Toyota,Corolla 2002 - 2014,Novo,1,Sala 03 - A2,"200,00",,Em estoque
+ITE-0681,ps867019,Pivo Bandeija Superior,NA,Chevrolet,S10 /  Blazer 1995 - 2011,Novo,2,Sala 03 - A2,"100,00",,Em estoque
+ITE-0682,34153523,Cinto Dianteiro,LD,Ford,Ka 2014 - 2021,Novo,1,Sala 03 - A2,"200,00",,Em estoque
+ITE-0683,703394061,Fechadura Porta Dianteira,LE,Fiat,Palio / Siena 2005 - 2012,Novo,1,Sala 03 - A2,"120,00",,Em estoque
+ITE-0684,51754192,Cubo Traseiro,LD/LE,Fiat,Palio / Siena / Punto / Bravo / Marea / Uno,Novo,1,Sala 03 - A2,"200,00",,Em estoque
+ITE-0685,2q0820769a,Suporte Mangueira Ar Condicionado,NA,VW,Nivus / Polo / Tcross / Virtus / Tera,Novo,1,Sala 03 - A2,"60,00",,Em estoque
+ITE-0686,5u0823509n,Fechadura Capo,NA,VW,Fox / Gol / Voyage / Saveiro / Jetta G5 G6 G7,Novo,1,Sala 03 - A2,"170,00",,Em estoque
+ITE-0687,ab3921431a72ab,Kit Trinco Encaixe Caçamba,LD/LE,Ford ,Ranger 2012 - 2023,Novo,1,Sala 03 - A2,"240,00",,Em estoque
+ITE-0688,95910101,Bucha Eixo Traseiro,LD/LE,Chevrolet,Onix  / Prisma / Cobalt / Sonic / Spin 2012 - 2019,Seminovo,2,Sala 03 - Caixa 38,"210,00",,Em estoque
+ITE-0689,52123583,Bandeja / Braço de Controle Superior Dianteiro,LD,Chevrolet,S10 / Blazer 2017 - 2026,Novo,1,Sala 03 - Caixa 38,"600,00",,Em estoque
+ITE-0690,93398900,Par Terminal de Direção,LE/LD,Chevrolet,Montana / Meriva 2003 - 2011,Novo,1,Sala 03 - Caixa 38,"250,00",,Em estoque
+ITE-0691,93338795,Biela Dianteira,LD/LE,Chevrolet,Corsa / Meriva / Montana / Vectra 2003 - 2012,Novo,1,Sala 03 - Caixa 38,"50,00",,Em estoque
+ITE-0692,4321112490,Manga de Eixo Dianteiro,LD,Toyota,Corolla 2010 - 2019,Usado,1,Sala 03 - Caixa 38,"600,00",Enferrujado,Em estoque
+ITE-0693,5u6809642bgru,Calha de Vedação Painel Lateral,LD,VW,Gol 2017 - 2022,Novo,1,Sala 03 - Caixa 38,"140,00",,Em estoque
+ITE-0694,04c199207ad,Suporte Coxim do Motor,NA,VW,Nivus / Polo / Tcross / Virtus / Golf / Up TSI,Novo,1,Sala 03 - Caixa 38,"600,00",,Em estoque
+ITE-0695,hf720e,Par Disco de Freio Dianteiro,LD/LE,Jeep,Renegade / Compass / Commander / Toro / Rampage,Novo,1,Sala 03 ,"560,00",,Em estoque
+ITE-0696,51940097,Semi Eixo Homocinetica,LE,Fiat,Strada 2004 - 2020,Novo,1,Sala 03 ,"800,00",,Em estoque
+ITE-0697,521733110,Amortecedor Dianteiro,LD,Fiat,Strada 2020 - 2024,Novo,2,Sala 03 - A1,"300,00",,Em estoque
+ITE-0698,44341002b01b00,Semi Eixo Dianteiro,LD,Toyota,Corolla 2019,Usado,1,Sala 03 - A1,"500,00",,Em estoque
+ITE-0699,5u0513025l,Amortecedor Traseiro,LE/LD,VW,Gol / Voyage G5 G6 ,Novo,1,Sala 03 - A1,"220,00",,Em estoque
+ITE-0700,st30000031,Amortecedor Dianteiro,LE/LD,Renault ,Capture / Duster / Oroch 2017 - 2019,Novo,1,Sala 03 - A1,"220,00",,Em estoque
+ITE-0701,gp30604,Amortecedor Dianteiro,LE/LD,Renault ,Kwid 2017 - 2021,Novo,1,Sala 03 - A1,"250,00",,Em estoque
+ITE-0702,51833954,Amortecedor Traseiro,LD/LE,Fiat,Palio / Uno / Mobi 2011 - 2016,Novo,1,Sala 03 - A1,"120,00",,Em estoque
+ITE-0703,52157946,Amortecedor Dianteiro,LD,Chevrolet,Onix / Prisma 2019 - 2026,Novo,1,Sala 03 - A1,"650,00",,Em estoque
+ITE-0704,521733080,Amortecedor Dianteiro,LE,Fiat,Strada 2020 - 2024,Novo,1,Sala 03 - A1,"300,00",,Em estoque
+ITE-0705,gp30334,Amortecedor Dianteiro,LD/LE,Fiat,Strada 2008 - 2018,Novo,1,Sala 03 - A1,"300,00",,Em estoque
+ITE-0706,51877165,Travessa Inferior Parachoque,NA,Fiat,Siena / Palio / Mobi / Uno 2011+,Novo,1,Sala 03,"140,00",,Em estoque
+ITE-0707,546116059r,Barra Estabilizadora Dianteira,NA,Renault ,Capture  2017 - 2021,Novo,1,Sala 03,"300,00",,Em estoque
+ITE-0708,em595001,Eletroventilador Radiador,NA,Nissand,Versa / March,Seminovo,1,Sala 03,"800,00",,Em estoque
+ITE-0709,m155524,Radiador ,NA,Fiat,Uno / Palio / Siena / Fiorino / Mobi,Usado,1,Sala 03,"460,00",baixado,Retirado
+ITE-0710,rmm1133hl,Radiador ,NA,Hyundai,HB20 2012 - 2024,Usado,1,Sala 03,"400,00",,Em estoque
+ITE-0711,10423304r,Semi Eixo Homocinetica Dianteiro,LD,Fiat,Strada / Crono 2019 - 2025,Novo,1,Sala 03,"800,00",,Em estoque
+ITE-0712,5u7867179,Forro Porta Dianteiro,LE,VW,Saveiro G5 G6 G7,Novo,1,Sala 03 - E3,"250,00",,Em estoque
+ITE-0713,566102700,Spoiler OverBump,NA,Toyota,Hilux 2021 - 2025,Novo,1,Sala 03 - E3,"800,00",com parafusos,Em estoque
+ITE-0714,735587827,Grade Interna Parachoque Dianteio,NA,Jeep,Renegade 2015 - 2020,Novo,1,Sala 03 - E3,"500,00",,Em estoque
+ITE-0715,5u0121207b,Defletor Ventoinha Radiador,NA,VW,Gol / Fox / Polo / Saveiro / Voyage 2010 - 2022,Novo,1,Sala 03 - D3,"250,00",,Em estoque
+ITE-0716,84918227,Friso Grade Superior Dianteiro,NA,Chevrolet,S10 / Blazer 2021 - 2024,Novo,2,Sala 03 - D3,"350,00",,Em estoque
+ITE-0717,xxxx,Grade Parachoque Dianteiro,NA,Ford,Ka 2014 - 2018,Novo,1,Sala 03 - D3,"200,00",,Em estoque
+ITE-0718,84672900,Friso Grade Inferior Dianteiro,NA,Chevrolet,S10 / Blazer 2021 - 2024,Novo,2,Sala 03 - D3,"250,00",,Em estoque
+ITE-0719,100179596,Moldura Inferior Tampa Caçamba,NA,Fiat,Strada 2010 - 2013,Novo,1,Sala 03 - A3,"400,00",,Em estoque
+ITE-0720,1837520x,Grade Inferior Parachoque Dianteiro,NA,Jeep,Compass 2017 - 2025,Novo,1,Sala 03 - A3,"600,00",,Em estoque
+ITE-0721,681600k010,Canaleta Porta Dianteira,LD,Toyota,Hilux 2016 - 2022,Novo,1,Sala 03 - A3,"200,00",,Em estoque
+ITE-0722,5311202870,Grade Inferior Parachoque,NA,Toyota,Corolla 2017 - 2019,Novo,1,Sala 03 - A3,"300,00",,Em estoque
+ITE-0723,10031,Grade Central Parachoque,NA,VW,Gol Gvi 2013 - 2016,Novo,1,Sala 03 - A3,"150,00",,Em estoque
+ITE-0724,10050,Grade Dianteira,NA,VW,Gol Gvi 2013 - 2016,Novo,1,Sala 03 - A3,"150,00",acompanha emblema,Em estoque
+ITE-0725,52047306,Moldura Inferior Grade Radiador,NA,Chevrolet,Onix / Prisma 2013 - 2016,Novo,1,Sala 03 - A3,"130,00",,Em estoque
+ITE-0726,52206554,Eletroventilador Radiador com Defletor,NA,Fiat,Uno / Fiorino / Palio / Siena / Mobi 2012 - 2017,Novo,1,Sala 03 - B3,"450,00",,Em estoque
+ITE-0727,5207912,Aerofolio Tampa Traseira,NA,Fiat,Cronos 2018 - 2024,Seminovo,1,Sala 03 - C3,"400,00",,Em estoque
+ITE-0728,327am,Radiador Agua,NA,Fiat,Palio / Uno / Mobi 2011 - 2016,Usado,1,Sala 03 - B3,"300,00",,Em estoque
+ITE-0729,xxxx,Grade Dianteiro Superior,NA,Jeep,Renegade 2019 - 2021,Novo,1,Sala 03 - C3,"400,00",,Em estoque
+ITE-0730,t301096,Eletro ventilador com Defletor Radiador,NA,Ford,Ka / Fiesta 2013 - 2018,Novo,1,Sala 03 - B3,"700,00",,Em estoque
+ITE-0731,v5020588,Eletro ventilador com Defletor Radiador,NA,Fiat,Palio / Siena / Strada / Idea 2017 - 2023,Novo,1,Sala 03 - B3,"500,00",,Em estoque
+ITE-0732,8241021,Defletor Ventoinha Radiador,NA,Chevrolet,Onix / Tracker 2020 - 2025,Novo,1,Sala 03 - B3,"150,00",,Em estoque
+ITE-0733,2gb121203j,Eletro ventilador com Defletor Radiador,NA,VW,Polo / Virtus / TCross / Nivus 2018 - 2022,Novo,1,Sala 03 - C3,"1.000,00",,Em estoque
+ITE-0734,25380h8xxx,Eletro ventilador com Defletor Radiador,NA,Hyundai,Hb20 2020 - 2023,Novo,1,Sala 03 - C3,"800,00",,Em estoque
+ITE-0735,921007719r,Condensador Ar condicionado,NA,Renault ,Kwid 2017 - 2021,Novo,1,Sala 03 - C3,"500,00",,Em estoque
+ITE-0736,214102118r,Radiador de Agua ,NA,Renault ,Kwid 2017 - 2021,Novo,1,Sala 03 - C3,"300,00",,Em estoque
+ITE-0737,94772237,Intercooler,NA,Chevrolet,S10 / Blazer 2021 - 2024,Novo,1,Sala 03 - C3,"900,00",,Em estoque
+ITE-0738,84672897,Inserto Grade Dianteira,NA,Chevrolet,S10 / Blazer 2021 - 2024,Novo,1,Sala 03 - D3,"450,00",,Em estoque
+ITE-0739,84672896,Inserto Central Grade Dianteira,NA,Chevrolet,S10 2021 - 2024,Novo,1,Sala 03 - D3,"280,00",,Em estoque
+ITE-0740,xxxx,Calota,NA,Fiat,Mobi,Usado,4,Sala 03 - C3 - D3,"0,00",aro 14 / 1 amassada,Em estoque
+ITE-0741,e3b11130ba,Calota,NA,Ford,Ka ,Novo,2,Sala 03 - C3 - D3,"150,00",aro 14,Em estoque
+ITE-0742,111captau,Calota,NA,Fiat,Strada / Palio / Siena 2013 - 2020,Novo,2,Sala 03 - C3 - D3,"100,00",aro 14,Em estoque
+ITE-0743,100209263,Calota,NA,Fiat,Uno Vivace,Novo,2,Sala 03 - C3 - D3,"120,00",aro 14,Em estoque
+ITE-0744,5u0601147r,Calota,NA,VW,Gol / Voyage / Saveiro G6 G7,Seminovo,4,Sala 03 - C3 - D3,"90,00",aro 14,Em estoque
+ITE-0745,292cbptau,Calota,NA,Fiat,Argo 2017 - 2020,Novo,2,Sala 03 - C3 - D3,"40,00",aro 14,Em estoque
+ITE-0746,100225608,Calota,NA,Fiat,Argo ,Novo,4,Sala 03 - C3 - D3,"140,00",aro 15,Em estoque
+ITE-0747,1530a161,Intercooler,NA,Mitsubishi,Triton / Pajeiro 2016 - 2023,Novo,1,Sala 03 - D3,"800,00",,Em estoque
+ITE-0748,863502e500,Grade Dianteira Radiador ,NA,Hyundai,Tucson 2007 - 2016,Novo,1,Sala 03 - D3,"300,00",,Em estoque
+ITE-0749,179400L140,Intercooler,NA,Toyota,Hilux / SW4 2016 - 2024,Novo,1,Sala 03 - D3,"500,00",,Em estoque
+ITE-0750,13177,Grade Dianteira Radiador ,NA,Fiat,Uno 2017 - 2022,Novo,1,Sala 03 - D3,"140,00",,Em estoque
+ITE-0751,10463689,Semi Eixo ,LD,Fiat,Argo / Cronos 2018+,Novo,1,Sala 03 - A1,"300,00",,Em estoque
+ITE-0752,865612e000,Grade Central Inferior Parachoque,NA,Hyundai,Tucson 2007 - 2016,Novo,1,Sala 03 - D3,"180,00",,Em estoque
+ITE-0753,4569631,Eletroventilador,NA,Fiat,Corsa / Kadett / Monza / Palio,Seminovo,1,Sala 03 - E3,"150,00",,Em estoque
+ITE-0754,6ea805588g,Painel Frontal Radiador,NA,VW,Polo / Virtus 2018 - 2025,Novo,1,Sala 03,"450,00",,Em estoque
+ITE-0755,1001934240,Calota,NA,Fiat,Strada 2014 - 2019,Novo,2,Sala 03 - C3 - D3,"130,00",aro 14,Em estoque
+ITE-0756,5u6867769c7t8,Tampão de Malas,NA,VW,Gol G7 G8,Novo,1,Sala 03 - D2 - E2,"200,00",,Em estoque
+ITE-0757,924807059r,Tubo Ar Condicionado,NA,Renault ,Master 2013+,Novo,1,Sala 03 - Caixa 36 - C1,"180,00",,Em estoque
+ITE-0758,5202855,Parachoque Traseiro,NA,Fiat,Uno 2010 - 2015,Seminovo,1,Sala 04 - D3,"200,00",,Em estoque
+ITE-0759,927402,Spoiler Parachoque Traseiro,NA,VW,Nivus 2019 - 2023,Seminovo,1,Sala 04 - D3,"480,00",,Em estoque
+ITE-0760,xxxx,Parachoque Dianteiro,NA,Fiat,Argo 2017 - 2021,Seminovo,1,Sala 04 - D3,"300,00",,Em estoque
+ITE-0761,5211902993,Parachoque Dianteiro,NA,Toyota,Corolla 2008 - 2011,Seminovo,1,Sala 04 - D3,"1.000,00",baixado,Retirado
+ITE-0762,xxxx,Parachoque Dianteiro,NA,Fiat,Palio 2012 - 2018,Usado,1,Sala 04 - D3,"200,00",torto,Em estoque
+ITE-0763,5204775,Parachoque Traseiro,NA,Fiat,Siena 2013 - 2022,Seminovo,1,Sala 04 - D3,"800,00",,Em estoque
+ITE-0764,26292590,Spoiler Parachoque Dianteiro,NA,Chevrolet,Montana 2023 - 2026,Novo,1,Sala 04 - D3,"800,00",,Em estoque
+ITE-0765,2773440x,Parachoque Dianteiro,NA,Jeep,Compass 2022 - 2023,Seminovo,1,Sala 04 - D3,"800,00",,Em estoque
+ITE-0766,e3b517k823an,Parachoque Traseiro,NA,Ford,Ka 2014 - 2017,Novo,1,Sala 04 - D3,"300,00",,Em estoque
+ITE-0767,xxxx,Parachoque Dianteiro,NA,Hyundai,Tucson 2005 - 2016,Usado,1,Sala 04 - D3,"200,00",,Em estoque
+ITE-0768,53288233,Saia Parachoque Traseiro,NA,Jeep,Compass 2017 - 2022,Seminovo,1,Sala 04 - D3,"700,00",torto,Em estoque
+ITE-0769,agn1517k835,Parachoque Traseiro,NA,Ford,Ecosport 2013 - 2017,Novo,1,Sala 04 - D3,"800,00",,Em estoque
+ITE-0770,53283073,Spoiler Dianteiro,NA,Jeep,Compass 2017 - 2021,Novo,1,Sala 04 - D3,"600,00",,Em estoque
+ITE-0771,92102r1100,Farol,LD,Hyundai,HB20 2020 - 2022,Novo,1,Sala 01,"1.000,00",LED,Em estoque
+ITE-0772,21211czl,Farol,LE,Toyota,Hilux 2021 - 2025,Novo,1,Sala 01,"500,00",,Em estoque
+ITE-0773,26309591,Farol,LD,Chevrolet,Onix 2020 - 2025,Novo,1,Sala 01,"0,00",LED / quebrado,Em estoque
+ITE-0774,46800748,Farol,LD,Fiat,Doblo 2007 - 2009,Novo,1,Sala 01,"250,00",,Em estoque
+ITE-0775,2827004810,Intercooler,NA,Hyundai,HB20 Turbo 2022 - 2025,Novo,1,Sala 01,"800,00",,Em estoque
+ITE-0776,xxxx,Grade Parachoque Dianteiro,LE,VW,Gol G6,Novo,1,Sala 03 - Caixa 36 - C1,"50,00",,Em estoque
+ITE-0777,xxxx,Grade Parachoque Dianteiro,LD,VW,Gol G6,Novo,1,Sala 03 - Caixa 36 - C1,"50,00",,Em estoque
+ITE-0778,60928487,Parachoque Dianteiro Inferior,NA,Jeep,Compass 2017 - 2021,Novo,1,Sala 05,"900,00",,Em estoque
+ITE-0779,866111s000,Parachoque Traseiro,NA,Hyundai,HB20 2012 - 2015,Novo,1,Sala 05,"320,00",,Em estoque
+ITE-0780,5207919,Parachoque Dianteiro,NA,Fiat,Strada 2020 - 2024,Novo,1,Sala 05,"900,00",,Em estoque
+ITE-0781,52119f2901,Parachoque Dianteiro,NA,Toyota,Corolla 2017 - 2019,Novo,1,Sala 05,"1.000,00",,Em estoque
+ITE-0782,2gx805903,Spoiler Parachoque Dianteiro,NA,VW,Polo 2019 - 2026,Novo,1,Sala 05,"600,00",,Em estoque
+ITE-0783,fd04504ba,Parachoque Dinateiro ,NA,Ford,Ranger 2016 - 2018,Usado,1,Sala 05,"300,00",,Em estoque
+ITE-0784,6ea853677,Grade Inferior Dianteira,NA,VW,Polo / Virtus 2019 - 2022,Novo,1,Sala 05,"400,00",,Em estoque
+ITE-0785,1sb805903j,Spoiler Inferior Parachoque Dianteiro,NA,VW,Up 2018 - 2021,Novo,1,Sala 05,"600,00",,Em estoque
+ITE-0786,xxxx,Parachoque Dianteiro,NA,Renault ,Kwid 2023 - 2025,Novo,1,Sala 05,"500,00",,Em estoque
+ITE-0787,5207921,Spoiler Parachoque Dianteiro,NA,Fiat,Strada 2021 - 2025,Novo,1,Sala 05,"300,00",,Em estoque
+ITE-0788,xxxx,Parachoque Traseiro ,NA,Toyota,Hilux,Novo,1,Sala 05,"0,00",,Em estoque
+ITE-0789,5u7809962c,Parabarro Roda Dianteiro,LD,VW,Gol / Saveiro 2017 - 2026,Novo,1,Sala 05,"200,00",,Em estoque
+ITE-0790,638426238r,Parabarro Dianteiro Protetor de Roda,LD,Renault ,Master 2022 - 2025,Novo,1,Sala 05,"350,00",,Em estoque
+ITE-0791,52038200,Extensão Parabarro Dianteiro,LD,Chevrolet,Onix / Prisma 2013 - 2019,Novo,1,Sala 05,"70,00",,Em estoque
+ITE-0792,525920d380,Defletor Traseiro Parabarro,LE,Toyota,Etios Hatch 2012 - 2016,Novo,1,Sala 05,"100,00",,Em estoque
+ITE-0793,52139950,Moldura Parabarro Traseiro,LE,Fiat,Strada 2020 - 2025,Novo,1,Sala 05,"150,00",,Em estoque
+ITE-0794,820037269,Proteção Sensor Abs,LE,Renault ,Duster 2013 - 2017,Novo,1,Sala 05,"90,00",,Em estoque
+ITE-0795,291301s000,Defletor Protetor Inferior Motor,LE,Hyundai,HB20 2013 - 2023,Novo,1,Sala 05,"75,00",,Em estoque
+ITE-0796,1949469d,Parabarro,NA,Ford,Ka 2019,Novo,1,Sala 05,"100,00",,Em estoque
+ITE-0797,52142296,Parabarro Caixa de Roda,LE,Chevrolet,Spin 2012 - 2026,Novo,1,Sala 05,"170,00",,Em estoque
+ITE-0798,850173615r,Ponteira Parachoque Traseira,LD,Renault ,Kwid 2018 - 2022,Novo,1,Sala 05,"300,00",,Em estoque
+ITE-0799,74551t5nm00,Tampa Parabarro Traseiro,LD,Honda,Fit 2015 - 2021,Novo,1,Sala 05,"190,00",,Em estoque
+ITE-0800,766210k070f,Parabarro Lameiro Dianteiro,LD,Toyota,Hilux 2006 - 2015,Novo,1,Sala 05,"140,00",,Em estoque
+ITE-0801,5144102461,Protetor de Carter Inferior,LD,Toyota,Corolla 2015 - 2019,Novo,1,Sala 05,"400,00",,Em estoque
+ITE-0802,94765376,Defletor Inferior Radiador Ar,NA,Chevrolet,Montana 2014 - 2024,Novo,1,Sala 05,"120,00",,Em estoque
+ITE-0803,51938941,Parabarro Dianteiro,LE,Fiat,Uno / Fiorino 2010 - 2014,Novo,2,Sala 05,"220,00",,Em estoque
+ITE-0804,74150t5nm10,Parabarro Dianteiro,LE,Honda,Fit 2018 - 2021,Usado,1,Sala 05,"200,00",trincado,Em estoque
+ITE-0805,52144359,Parabarro Dianteiro Protetor de Roda,LD,Fiat,Toro 2016 - 2021,Novo,1,Sala 05,"180,00",,Em estoque
+ITE-0806,52043001,Parabarro Dianteiro,LE,Fiat,Toro 2016 - 2021,Novo,1,Sala 05,"600,00",,Em estoque
+ITE-0807,538060k180,Parabarro Dianteiro,LE,Toyota,Hilux 2016 - 2021,Novo,1,Sala 05,"1.000,00",,Em estoque
+ITE-0808,31772xx,Parabarro Dianteiro,LD,Fiat,Mobi 2018 - 2022,Novo,1,Sala 05,"400,00",,Em estoque
+ITE-0809,52045492,Parabarro Dianteiro,LD,Fiat,Argo / Cronos 2017+,Novo,1,Sala 05,"380,00",,Em estoque
+ITE-0810,31514,Paralama Interno Dianteiro,LD,VW,Gol / Saveiro G2,Novo,1,Sala 05,"120,00",,Em estoque
+ITE-0811,j60824,Parabarro Paralama Dianteiro,LD,Fiat,Palio 2012 - 2018,Usado,1,Sala 05,"200,00",,Em estoque
+ITE-0812,94750377,Parabarro Dianteiro,LD,Chevrolet,Montana 2021,Novo,1,Sala 05,"120,00",,Em estoque
+ITE-0813,51915392,Parabarro Dianteiro,LD,Fiat,Palio / Strada 2008 - 2019,Novo,2,Sala 05,"250,00",,Em estoque
+ITE-0814,5u5810971c,Parabarro Traseiro ,LE,VW,Voyage / Gol G5 G6,Novo,1,Sala 05,"190,00",,Em estoque
+ITE-0815,868121s000,Parabarro Dianteiro,LD,Hyundai,HB20 2012 - 2019,Novo,1,Sala 05,"200,00",baixado,Retirado
+ITE-0816,51946714,Parabarro Dianteiro ,LE,Fiat,Strada 2013 - 2020,Novo,2,Sala 05,"260,00",,Em estoque
+ITE-0817,n1wz16102f,Parabarro Dianteiro,LD,Ford,Ranger 2019 - 2023,Novo,1,Sala 05,"750,00",,Em estoque
+ITE-0818,86811m4000,Parabarro Dianteiro,LE,Hyundai,Creta 2017 - 2025,Novo,1,Sala 05,"250,00",,Em estoque
+ITE-0819,5u0809958,Parabarro Dianteiro ,LD,VW,Gol / Voyage G5 G6 G7 G8,Novo,1,Sala 05,"150,00",,Em estoque
+ITE-0820,638429lh0a,Parabarro Dianteiro,LD,Nissan,March 2012 - 2020,Novo,1,Sala 05,"200,00",,Em estoque
+ITE-0821,538760d650,Parabarro Dianteiro,LE,Toyota,Yaris 2018 - 2025,Novo,1,Sala 05,"250,00",,Em estoque
+ITE-0822,538050k340,Parabarro Dianteiro,LD,Toyota,Hilux 2020 - 2025,Novo,1,Sala 05,"600,00",,Em estoque
+ITE-0823,5u0809958d,Parabarro Dianteira,LD,VW,Gol / Voyage 2017 - 2022,Novo,1,Sala 05,"250,00",,Em estoque
+ITE-0824,52026550,Parabarro Dianteiro,LD,Chevrolet,S10 / Blazer 2012 - 2016,Novo,1,Sala 05,"250,00",,Em estoque
+ITE-0825,538050k030,Parabarro Dianteiro,LD,Toyota,Hilux 2009 - 2011,Novo,1,Sala 05,"600,00",,Em estoque
+ITE-0826,638414175r,Parabarro Dianteiro,LE,Renault ,Kwid 2017 - 2020,Novo,1,Sala 05,"140,00",,Em estoque
+ITE-0827,31525,Parabarro Dianteiro,LE,Fiat,Palio 2001 - 2013,Novo,1,Sala 05,"200,00",baixado,Retirado
+ITE-0828,52045490,Parabarro Dianteiro,LE,Fiat,Argo / Cronos 2018+,Novo,1,Sala 05,"250,00",,Em estoque
+ITE-0829,xxxx,Parabarro,LE,Fiat,Palio 2004 - 2017,Novo,1,Sala 05,"200,00",,Em estoque
+ITE-0830,538050k290,Parabarro Dianteiro,LD,Toyota,Hilux / SW4 2020 - 2026,Novo,1,Sala 05,"700,00",,Em estoque
+ITE-0831,51938938,Parabarro Dianteiro,LD,Fiat,Fiorino / Uno 2011 - 2021,Novo,1,Sala 05,"250,00",,Em estoque
+ITE-0832,6563802290,Parabarro Traseiro ,LE,Toyota,Corolla 2020 - 2025,Novo,1,Sala 05,"1.000,00",,Em estoque
+ITE-0833,51842375,Parabarro Traseiro ,LE,Fiat,Strada 2010 - 2019,Novo,1,Sala 05,"400,00",,Em estoque
+ITE-0834,52017221,Parabarro Lameiro Traseiro,LE,Chevrolet,S10 2012 - 2025,Seminovo,1,Sala 05,"120,00",,Em estoque
+ITE-0835,51946712,Tampa Parabarro Dianteiro,LD,Fiat,Strada 2013 - 2020,Seminovo,1,Sala 05,"80,00",,Em estoque
+ITE-0836,861801s000,Moldura Externa Acabamento Retorviso,LE,Hyundai,HB20 2012 - 2019,Novo,1,Sala 05,"100,00",,Em estoque
+ITE-0837,51961304,Isolador Acustico Paralama Dianteiro,LD,Fiat,Toro 2016 - 2022,Novo,1,Sala 05,"150,00",,Em estoque
+ITE-0838,xxxx,Vidro Dianteiro,LE,Hyundai,Creta 2022 - 2025,Novo,1,Sala 04 - D1,"300,00",,Em estoque
+ITE-0839,741905,Vidro Dianteiro,LD,Ford,Focus 2014 - 2019,Novo,1,Sala 04 - D1,"320,00",,Em estoque
+ITE-0840,631875,Vidro Vigia Traseiro,NA,Ford,Ranger 2013 - 2016,Novo,1,Sala 04 - D1,"450,00",,Em estoque
+ITE-0841,28407787,Vidro Dianteiro,LE,Chevrolet,Cobalt 2011 - 2020,Novo,1,Sala 04 - D1,"300,00",,Em estoque
+ITE-0842,30543934,Vidro Dianteiro,LE,Chevrolet,Onix 2020 - 2025,Novo,1,Sala 04 - D1,"300,00",,Em estoque
+ITE-0843,414994352,Vidro Dianteiro,LE,Ford,Ranger 2013 - 2016,Novo,1,Sala 04 - D1,"350,00",,Em estoque
+ITE-0844,28502423,Vidro Dianteiro,LE,Mercedes,1938s Cara Chata 1998 - 2006,Novo,1,Sala 04 - D1,"300,00",,Em estoque
+ITE-0845,24686631,Vidro Dianteiro,LD,Fiat,Palio 2012 - 2017,Novo,1,Sala 04 - D1,"150,00",,Em estoque
+ITE-0846,28407787,Vidro Dianteiro,LE,Volvo,Vm 2003+,Novo,1,Sala 04 - D1,"400,00",,Em estoque
+ITE-0847,45841071,Vidro Vigia Traseiro,NA,Hyundai,Creta 2022 - 2025,Novo,1,Sala 04 - D1,"520,00",,Em estoque
+ITE-0848,33637153,Vidro Dianteiro,LD/LE,Mercedes,709 PTA 1981 - 1998,Novo,1,Sala 04 - D1,"200,00",,Em estoque
+ITE-0849,16355786,Vidro Dianteiro,LE,Fiat,Uno 1989 - 2014,Novo,1,Sala 04 - D1,"180,00",,Em estoque
+ITE-0850,18505618,Vidro Dianteiro,LD,Fiat,Palio 1996 - 2017,Novo,1,Sala 04 - D1,"200,00",,Em estoque
+ITE-0851,xxxx,Vidro Dianteiro,?,Renault ,Sandero 2007 - 2014,Novo,2,Sala 04 - D1,"360,00",,Em estoque
+ITE-0852,27251494,Vidro Traseiro,LD,Chevrolet,S10 2012 - 2025,Novo,1,Sala 04 - D1,"350,00",,Em estoque
+ITE-0853,32304505,Vidro Traseiro,LD,Toyota,Hilux 2006 - 2015,Novo,1,Sala 04 - D1,"380,00",,Em estoque
+ITE-0854,31608813,Vidro Vigia Traseiro,NA,Mercedes,1938S Cara Chata 1999 - 2006,Novo,1,Sala 04 - D1,"340,00",,Em estoque
+ITE-0855,18505618,Vidro Dianteiro,LE,Fiat,Palio 1996 - 2017,Novo,2,Sala 04 - D1,"220,00",,Em estoque
+ITE-0856,34021841,Vidro Traseiro,LD,VW,Amarok 2011 - 2025,Novo,1,Sala 04 - D1,"230,00",,Em estoque
+ITE-0857,28474050,Vidro Dianteiro,LD,Toyota,Hilux 2006 - 2015,Novo,1,Sala 04 - D1,"380,00",,Em estoque
+ITE-0858,a207atdr4gty1,Vidro Traseiro,LD,Honda,Civic 2017+,Novo,1,Sala 04 - D1,"400,00",,Em estoque
+ITE-0859,27130467,Vidro Traseiro,LD,Toyota,Hilux 2016+,Novo,1,Sala 04 - D2,"350,00",,Em estoque
+ITE-0860,43219215,Vidro Dianteiro,LD,Citroen,C3 2013 - 2021,Novo,1,Sala 04 - D2,"350,00",,Em estoque
+ITE-0861,5215902560,Parachoque Traseiro,NA,Toyota,Corolla 2008 - 2011,Novo,1,Sala 05,"600,00",trincado / baixado,Retirado
+ITE-0862,86511m4500,Parachoque Dianteiro,NA,Hyundai,Creta 2017 - 2021,Novo,1,Sala 05,"600,00",,Em estoque
+ITE-0863,86512m4500,Parachoque Inferior Dianteiro,NA,Hyundai,Creta 2017 - 2021,Novo,1,Sala 05,"600,00",,Em estoque
+ITE-0864,5320802130,Suporte Trava Capo,NA,Toyota,Corolla 2009 - 2014,Novo,1,Sala 03 - Caixa 23 - D1,"160,00",baixado,Retirado
+ITE-0865,5311202200,Grade Inferior Parachoque,NA,Toyota,Corolla 2009 - 2012,Novo,1,Sala 03 - Caixa 36 - C1,"200,00",baixado,Retirado
+ITE-0866,521290a030,Spoiler Parachoque Inferior,NA,Toyota,Corolla 2021 - 2026,Novo,1,Sala 05,"500,00",,Em estoque
+ITE-0867,fca9950vde,Vidro Vigia Traseiro,NA,Ford,F250 - F350 1999+,Novo,1,Sala 04 - E1,"500,00",,Em estoque
+ITE-0868,1682899,Vidro Parabrisa,NA,VW,Up 2016 - 2021,Novo,2,Sala 04 - E1,"700,00",com sensor,Em estoque
+ITE-0869,1117779,Vidro Parabrisa,NA,Chevrolet,S10 / Blazer 2017+,Novo,1,Sala 04 - E1,"730,00",,Em estoque
+ITE-0870,657001,Vidro Parabrisa,NA,Nissan,Versa 2012 - 2014,Novo,1,Sala 04 - E1,"800,00",,Em estoque
+ITE-0871,1643479,Vidro Parabrisa,NA,BMW,X3 2018 - 2025,Novo,1,Sala 04 - E1,"3.000,00",,Em estoque
+ITE-0872,2470439,Vidro Parabrisa,NA,Mitsubishi,L200 Triton Sport 2017+,Novo,1,Sala 04 - E1,"950,00",,Em estoque
+ITE-0873,4904100,Vidro Parabrisa,NA,Fiat,Pulse / Fastback 2022+,Novo,1,Sala 04 - E1,"0,00",danificado (placa),Em estoque
+ITE-0874,2139299,Vidro Parabrisa,NA,Fiat,Doblo 2002 - 2025,Novo,1,Sala 04 - E1,"650,00",,Em estoque
+ITE-0875,1974919,Vidro Parabrisa,NA,Toyota,Hilux 2021 - 2022,Novo,2,Sala 04 - E1,"1.200,00",,Em estoque
+ITE-0876,567772,Vidro Parabrisa,NA,Renault ,Sandero 2008 - 2014,Novo,1,Sala 04 - E1,"500,00",,Em estoque
+ITE-0877,4904198,Vidro Parabrisa,NA,Toyota,Hilux 2021+,Novo,1,Sala 04 - E1,"1.500,00",camera,Em estoque
+ITE-0878,1104509,Vidro Parabrisa,NA,Toyota,Hilux 2016 - 2022,Novo,1,Sala 04 - E1,"800,00",,Em estoque
+ITE-0879,1117779,Vidro Parabrisa,NA,Chevrolet,S10 / Blazer,Novo,1,Sala 04 - E1,"700,00",,Em estoque
+ITE-0880,377338,Vidro Parabrisa,NA,Mitsubishi,L200 Triton 2008 - 2017,Novo,1,Sala 04 - E1,"800,00",,Em estoque
+ITE-0881,1956899,Vidro Parabrisa,NA,Chevrolet,Corsa 2012 - 2016,Novo,1,Sala 04 - E1,"600,00",,Em estoque
+ITE-0882,4901192,Vidro Parabrisa,NA,VW,Gol / Voyage G5 G6,Novo,1,Sala 04 - E1,"450,00",,Em estoque
+ITE-0883,4905262,Vidro Parabrisa,NA,Fiat,Argo / Cronos 2017+,Novo,1,Sala 04 - E1,"600,00",,Em estoque
+ITE-0884,782026b,Vidro Parabrisa,NA,Honda,CRV 2012+,Novo,1,Sala 04 - C,"500,00",,Em estoque
+ITE-0885,1348423,Vidro Parabrisa,NA,Toyota,Yaris 2018 - 2025,Novo,1,Sala 04 - E1,"1.100,00",,Em estoque
+ITE-0886,1348413,Vidro Parabrisa,NA,Toyota,Yaris 2018 - 2025,Novo,1,Sala 04 - E1,"1.000,00",,Em estoque
+ITE-0887,2539299c,Vidro Parabrisa,NA,VW,Golf 2014 - 2020,Novo,1,Sala 04 - E2,"900,00",,Em estoque
+ITE-0888,1872739,Vidro Parabrisa,NA,VW,TCross 2020 - 2025,Novo,1,Sala 04 - E2,"900,00",,Em estoque
+ITE-0889,772598c,Vidro Parabrisa,NA,Ford,Fusion 2013 - 2020,Novo,1,Sala 04 - E2,"1.300,00",,Em estoque
+ITE-0890,1661039b,Vidro Parabrisa,NA,Toyota,Corolla 2020 - 2025,Novo,1,Sala 04 - E2,"1.500,00",,Em estoque
+ITE-0891,1872149,Vidro Parabrisa,NA,Fiat,Toro 2016 - 2021,Novo,1,Sala 04 - E2,"900,00",,Em estoque
+ITE-0892,pga9931ds,Vidro Parabrisa,NA,Peugeot,206 / 207 ,Novo,1,Sala 04 - E2,"850,00",,Em estoque
+ITE-0893,872739,Vidro Parabrisa,NA,VW,TCross 2020 - 2025,Novo,1,Sala 04 - E2,"1.000,00",,Em estoque
+ITE-0894,872189,Vidro Parabrisa,NA,Jeep,Compass 2017 - 2021,Novo,1,Sala 04 - E2,"1.000,00",,Em estoque
+ITE-0895,2403900225,Vidro Parabrisa,NA,Ford ,Ecosport 2013 - 2017,Novo,1,Sala 04 - E2,"650,00",,Em estoque
+ITE-0896,1767959,Vidro Parabrisa,NA,Volvo,XC60 2013 - 2017,Novo,1,Sala 04 - E2,"3.000,00",,Em estoque
+ITE-0897,1879559,Vidro Parabrisa,NA,Volvo,XC40 2018+,Novo,1,Sala 04 - E2,"3.000,00",,Em estoque
+ITE-0898,1389969,Vidro Parabrisa,NA,xxxx,xxxx,Novo,1,Sala 04 - E2,"800,00",trincado,Retirado
+ITE-0899,400033869,Vidro Parabrisa,NA,Toyota,Corolla 2008 - 2013,Novo,1,Sala 04 - E2,"780,00",,Em estoque
+ITE-0900,730476,Vidro Parabrisa,NA,Honda,HRV 2016 - 2022,Novo,1,Sala 04 - E2,"1.000,00",,Em estoque
+ITE-0901,1774119,Vidro Parabrisa,NA,Hyundai,HB20 2020+,Novo,1,Sala 04 - E2,"650,00",,Em estoque
+ITE-0902,2000339b,Vidro Parabrisa,NA,Fiat,Toro 2016 - 2021,Novo,1,Sala 04 - E2,"760,00",,Em estoque
+ITE-0903,1595619b,Vidro Parabrisa,NA,Toyota,Corolla 2020 - 2025,Novo,1,Sala 04 - E2,"1.100,00",,Em estoque
+ITE-0904,4904442,Vidro Parabrisa,NA,Fiat,Toro 2016 - 2020,Novo,1,Sala 04 - E2,"760,00",,Em estoque
+ITE-0905,1610079,Vidro Parabrisa,NA,Hyundai,HB20 2020 - 2022,Novo,1,Sala 04 - E2,"700,00",,Em estoque
+ITE-0906,1826649,Vidro Parabrisa,NA,Ford,Ka 2015 - 2021,Novo,1,Sala 04 - E2,"600,00",,Em estoque
+ITE-0907,xxxx,Vidro Parabrisa,NA,VW,TCross 2020 - 2025,Novo,1,Sala 04 - E2,"680,00",,Em estoque
+ITE-0908,4901200,Vidro Parabrisa,NA,Hyundai,HB20 2012 -  2019,Novo,1,Sala 04 - E2,"580,00",trincado,Em estoque
+ITE-0909,1188938,Vidro Parabrisa,NA,Nissan,Kicks 2017 - 2021,Novo,1,Sala 04 - E2,"860,00",,Em estoque
+ITE-0910,1872379a,Vidro Parabrisa,NA,VW,TCross 2020 - 2025,Novo,1,Sala 04 - E2,"700,00",,Em estoque
+ITE-0911,11761899,Vidro Parabrisa,NA,Hyundai,Creta 2017 - 2021,Novo,1,Sala 04 - E2,"750,00",,Em estoque
+ITE-0912,1816749b,Vidro Parabrisa,NA,Renault ,Sandero 2015 - 2023,Novo,1,Sala 04 - E2,"770,00",,Em estoque
+ITE-0913,1732139,Vidro Parabrisa,NA,BMW,X6 2014 - 2026,Novo,1,Sala 04 - E2,"12.000,00",,Em estoque
+ITE-0914,2236269,Vidro Parabrisa,NA,Ford,Ranger 2013 - 2016,Novo,2,Sala 04 - E2,"900,00",,Em estoque
+ITE-0915,1678899,Vidro Parabrisa,NA,Hyundai,Santa Fe 2011 - 2013,Novo,1,Sala 04 - E2,"2.200,00",,Em estoque
+ITE-0916,4903889,Vidro Parabrisa,NA,Renault ,Logan 2008 - 2012,Novo,1,Sala 04 - E2,"600,00",,Em estoque
+ITE-0917,2323009,Vidro Parabrisa,NA,Chevrolet,Montana 2023 - 2026,Novo,1,Sala 04 - E2,"1.200,00",,Em estoque
+ITE-0918,2139359,Vidro Parabrisa,NA,Toyota,Corolla 2015 - 2019,Novo,1,Sala 04 - E2,"800,00",,Em estoque
+ITE-0919,xxxx,Vidro Parabrisa,NA,Chevrolet,Tracker 2013 - 2019,Usado,1,Sala 04 - C,"700,00",,Em estoque
+ITE-0920,1159679b,Vidro Parabrisa,NA,Toyota,Corolla 2018 - 2019,Novo,1,Sala 04 - C,"800,00",,Em estoque
+ITE-0921,457942b,Vidro Parabrisa,NA,Honda,Civic 2007 - 2011,Novo,1,Sala 04 - C,"830,00",,Em estoque
+ITE-0922,2078779,Vidro Parabrisa,NA,Jeep,Compass 2017 - 2021,Novo,1,Sala 04 - C,"1.000,00",,Em estoque
+ITE-0923,2516399b,Guarnição Lateral Superior,NA,Renault ,Master 2013+,Novo,1,Sala 03 - Caixa 35 - B1,"110,00",,Em estoque
+ITE-0924,855996,Guarnição Lateral Superior,NA,Ford,Cargo 2012+,Novo,1,Sala 03 - Caixa 35 - B1,"120,00",,Em estoque
+ITE-0925,51791887,Borracha Tampa Traseiro,NA,Fiat,Uno 2004 - 2013,Novo,1,Sala 03 - Caixa 35 - B1,"220,00",,Em estoque
+ITE-0926,8605505,Guarnição Parabrisa,NA,Ford ,Cargo,Usado,1,Sala 03 - Caixa 35 - B1,"250,00",,Em estoque
+ITE-0927,15019,Grade Frontal,NA,Toyota,Hilux 2009 - 2011,Novo,1,Sala 03 - Caixa 36 - C1,"330,00",,Em estoque
+ITE-0928,531000k700,Grade Dianteira  ,NA,Toyota,Hilux 2012 - 2015,Novo,1,Sala 03 - Caixa 36 - C1,"450,00",,Em estoque
+ITE-0929,081171916l,Lanterna,LE,Honda,HRV 2015 - 2018,Novo,1,Sala 05 - Caixa 39,"400,00",,Em estoque
+ITE-0930,92402r1200,Lanterna,LD,Hyundai,HB20S 2020 - 2022,Novo,1,Sala 05 - Caixa 39,"450,00",tampa,Em estoque
+ITE-0931,035521919lr,Lanterna,LE,Citroen,C4 2008 - 2014,Novo,1,Sala 05 - Caixa 39,"550,00",hatch,Em estoque
+ITE-0932,622224819r,Suporte Parachoque Dianteiro,LD,Renault ,Oroch 2023 - 2025,Novo,1,Sala 03 - Caixa 26,"140,00",,Em estoque
+ITE-0933,261a35148r,Moldura Farol de Milha,LE,Renault ,Duster 2016 - 2020,Novo,1,Sala 03 - Caixa 26,"90,00",,Em estoque
+ITE-0934,52139586,Fechadura Capo Antifurto,NA,Chevrolet,S10 / Blazer 2013 - 2024,Novo,1,Sala 03 - Caixa 26,"400,00",,Em estoque
+ITE-0935,52192475,Parabarro Dianteiro,LE,Fiat,Argo 2018 - 2025,Novo,1,Sala 05,"340,00",,Em estoque
+ITE-0936,31933,Parabarro Dianteiro,LE,Chevrolet,Cruze 2017 - 2024,Novo,1,Sala 05,"400,00",,Em estoque
+ITE-0937,2535959,Parabarro Dianteiro,LE,Fiat,Strada 2021 - 2026,Novo,1,Sala 05,"350,00",,Em estoque
+ITE-0938,5387602581,Parabarro Dianteiro,LE,Toyota,Corolla 2015 - 2019,Novo,1,Sala 05,"400,00",,Em estoque
+ITE-0939,5387502551,Parabarro Dianteiro,LD,Toyota,Corolla 2015 - 2019,Novo,1,Sala 05,"400,00",,Em estoque
+ITE-0940,99433,Paralama,LE,Fiat,Palio 2004 - 2007,Novo,1,Sala 05,"200,00",baixado,Retirado
+ITE-0941,50822ta9613,Coxim Hidraulico Motor,LD,Honda,Fit / City / WRV / HRV 2015 - 2021,Novo,1,Sala 03 - A2,"200,00",,Em estoque
+ITE-0942,100256273,Cinto Dianteiro,LD,Fiat,Strada 2021 - 2026,Novo,1,Sala 03 - A2,"200,00",,Em estoque
+ITE-0943,103206005224,Alternador,NA,Hyundai,HB20 2016 - 2019,Novo,1,Sala 03 - A2,"500,00",,Em estoque
+ITE-0944,26248153,Absorvedor de Impacto Dianteiro,NA,Chevrolet,Onix 2020 - 2026,Novo,1,Sala 03 - B2,"150,00",,Em estoque
+ITE-0945,5261102340,Absorvedor Dianteiro,NA,Toyota,Corolla 2015 - 2017,Novo,1,Sala 03 - B2,"300,00",,Em estoque
+ITE-0946,5211602430,Suporte Guia Parachoque Dianteiro,LE,Toyota,Corolla 2017 - 2019,Novo,1,Sala 03 - Caixa 40,"60,00",,Em estoque
+ITE-0947,5211502450,Suporte Guia Parachoque Dianteiro,LD,Toyota,Corolla 2017 - 2019,Novo,1,Sala 03 - Caixa 40,"60,00",,Em estoque
+ITE-0948,5211602280,Suporte Guia Parachoque Dianteiro,LE,Toyota,Corolla 2017 - 2019,Novo,2,Sala 03 - Caixa 40,"120,00",,Em estoque
+ITE-0949,8148202810,Moldura Farol de Milha,LE,Toyota,Corolla 2017 - 2019,Novo,1,Sala 03 - Caixa 40,"100,00",,Em estoque
+ITE-0950,71111t9lm00,Defletor Parachoque Dianteiro,LD,Honda ,City 2015 - 2021,Novo,1,Sala 03 - Caixa 40,"110,00",,Em estoque
+ITE-0951,71128t9lm00,Suporte Grade Dianteira,LE,Honda ,City 2015 - 2021,Novo,1,Sala 03 - Caixa 40,"120,00",,Em estoque
+ITE-0952,71116t9at00,Defletor Lateral Radiador,LE,Honda ,City 2015 - 2021,Novo,1,Sala 03 - Caixa 40,"120,00",,Em estoque
+ITE-0953,52055423,Refletor Parachoque Traseiro,LE,Fiat,Cronos 2018+,Novo,1,Sala 03 - Caixa 40,"90,00",,Em estoque
+ITE-0954,51839946,Fechadura Elétrica Mala,NA,Fiat,Siena / Cronos / Argos / Pulse / Doblo 2011 - 2021,Novo,1,Sala 03 - B2,"150,00",,Em estoque
+ITE-0955,52054519,Dobradiça Mala,LE,Fiat,Cronos 2018+,Novo,1,Sala 03 - Caixa 34 - B1,"300,00",,Em estoque
+ITE-0956,xxxx,Dobradiça Mala,LD,Fiat,Cronos 2018+,Novo,1,Sala 03 - Caixa 34 - B1,"300,00",,Em estoque
+ITE-0957,87742m4000,Moldura Paralama Traseiro,LD,Hyundai,Creta 2016 - 2021,Novo,1,Sala 03 - Caixa 40,"140,00",,Em estoque
+ITE-0958,52085759,Suporte Guia Parachoque Traseiro,NA,Fiat,Crono 2018 - 2021,Novo,1,Sala 03 - Caixa 40,"400,00",,Em estoque
+ITE-0959,863531s500,Grade Interna Radiador,NA,Hyundai,HB20 2016 - 2019,Novo,1,Sala 03 - Caixa 40,"290,00",,Em estoque
+ITE-0960,800006357,Grade Dianteiro Radiador,NA,Fiat,Strada 2021 - 2025,Novo,1,Sala 03 - Caixa 40,"300,00",,Em estoque
+ITE-0961,26223758,Dobradiça Capo,LD,Chevrolet,Onix 2020 - 2026,Novo,1,Sala 03 - Caixa 34 - B1,"100,00",,Em estoque
+ITE-0962,26223757,Dobradiça Capo,LE,Chevrolet,Onix 2020 - 2026,Novo,1,Sala 03 - Caixa 34 - B1,"100,00",,Em estoque
+ITE-0963,26212147,Guia Parachoque Dianteiro,LD,Chevrolet,Onix 2020 - 2026,Novo,1,Sala 03 - Caixa 34 - B1,"100,00",,Em estoque
+ITE-0964,977751s101,Mangueira Ar Condicionado,NA,Hyundai,HB20 2016 - 2019,Novo,1,Sala 03 - Caixa 36 - C1,"1.000,00",,Em estoque
+ITE-0965,5u0853677d,Grade Inferior Central Parachoque Dianteiro,NA,VW,Gol / Voyage G6,Usado,1,Sala 03 - Caixa 40,"200,00",,Em estoque
+ITE-0966,xxxx,Moldura Farol de Milha,LE,VW,Gol Gvi 2013 - 2016,Novo,1,Sala 03 - Caixa 40,"100,00",,Em estoque
+ITE-0967,xxxx,Moldura Farol de Milha,LD,VW,Gol Gvi 2013 - 2016,Novo,1,Sala 03 - Caixa 40,"100,00",,Em estoque
+ITE-0968,18282901,Farol de Milha ,LE,VW,Gol / Voyage G6,Novo,1,Sala 03 - A2,"80,00",,Em estoque
+ITE-0969,5u0121207b,Defletor Ventoinha,NA,VW,Voyage / Gol / Fox / Saveiro 2004 - 2012,Novo,1,Sala 03,"170,00",,Em estoque
+ITE-0970,xxxx,Lanterna,LD,Ford,Fiesta 2003 - 2010,Novo,1,Sala 05,"150,00",sedan,Em estoque
+ITE-0971,xxxx,Lanterna,LE,Ford,Fiesta 2003 - 2010,Novo,1,Sala 05,"150,00",sedan,Em estoque
+ITE-0972,100276608,Farol,LE,Fiat,Strada 2021 - 2026,Novo,1,Sala 05,"800,00",,Em estoque
+ITE-0973,xxxx,Parachoque Diamteiro Inferior,NA,Fiat,Strada 2021 - 2026,Novo,1,Sala 05,"320,00",,Em estoque
+ITE-0974,52411yp080,Spoiler Aplique parachoque inferior dianteiro,NA,Toyota,SW4 2021 - 2023,Novo,1,Sala 03 - Caixa 40,"250,00",,Em estoque
+ITE-0975,526010k100,Absorvedor de Impacto Dianteiro,NA,Toyota,SW4 2016 - 2021,Novo,1,Sala 03 - Caixa 40,"340,00",,Em estoque
+ITE-0976,53294yp170,Defletor Radiador,LE,Toyota,SW4 2021 - 2024,Novo,1,Sala 03 - Caixa 40,"330,00",,Em estoque
+ITE-0977,100279006,Moldura Paralama Dianteiro,LD,Fiat,Strada 2021 - 2024,Novo,1,Sala 03 - Caixa 40,"350,00",,Em estoque
+ITE-0978,100279008,Moldura Paralama Dianteiro,LD,Fiat,Strada 2021 - 2024,Novo,1,Sala 03 - Caixa 40,"350,00",,Em estoque
+ITE-0979,52157908,Agregado Suspensão Dianteiro,NA,Fiat,Strada 2021 - 2026,Novo,1,Sala 05,"2.000,00",,Em estoque
+ITE-0980,xxxx,Alma Parachoque Dianteiro,NA,Hyundai,HB20 2016 - 2018,Novo,1,Sala 05,"200,00",,Em estoque
+ITE-0981,52126918,Alma Parachoque Dianteiro,NA,Fiat,Strada 2021 - 2026,Novo,1,Sala 05,"600,00",,Em estoque
+ITE-0982,,,,,,,,,,,Em estoque
+ITE-0983,,,,,,,,,,,Em estoque
+ITE-0984,,,,,,,,,,,Em estoque
+ITE-0985,,,,,,,,,,,Em estoque
+ITE-0986,,,,,,,,,,,Em estoque
+ITE-0987,,,,,,,,,,,Em estoque
+ITE-0988,,,,,,,,,,,Em estoque
+ITE-0989,,,,,,,,,,,Em estoque
+ITE-0990,,,,,,,,,,,Em estoque
